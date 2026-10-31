@@ -1,0 +1,33 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "analysis",
+    "hash_scope": "payload",
+    "locator": "analysis.json",
+    "sha256": "9d4efb818c44b2f56a042514b29714521e09aff1cb5d085d1bb41ec0a025a437"
+  },
+  "arm_id": "scalar-no-review",
+  "attempted_count": 120,
+  "estimate": {
+    "method": "severe accepted / all accepted; scheduled coverage in analysis",
+    "status": "reported",
+    "unit": "fraction",
+    "value": 0.675
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ai04-pilot",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 4,
+  "limitations": [
+    "Synthetic-only; unavailable human/model arms are unattempted, not measured failures.",
+    "Research acceptance never grants authority; zero errors is not a safety guarantee."
+  ],
+  "metric_id": "consequential-error-among-accepted",
+  "project_id": "AI-04",
+  "result_id": "pilot-scalar-no-review",
+  "scheduled_count": 120,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 120
+}

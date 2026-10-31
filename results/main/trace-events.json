@@ -1,0 +1,86 @@
+[
+  {
+    "event_id": "main-event-0",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "2606f1d4c24372a995954d2698a5428b9f7d75038918ec5d485da57bfcb2a249"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "2606f1d4c24372a995954d2698a5428b9f7d75038918ec5d485da57bfcb2a249"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-main-batch",
+    "run_id": "ai04-main",
+    "schema_version": "0.1.0",
+    "sequence": 0,
+    "stage": "observation_received",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:24:05.390359Z"
+  },
+  {
+    "event_id": "main-event-1",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "2606f1d4c24372a995954d2698a5428b9f7d75038918ec5d485da57bfcb2a249"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "decisions",
+        "hash_scope": "payload",
+        "locator": "decisions.json",
+        "sha256": "540c724d4e051f4cde0b5707913b728ee89d70c500b442417858459b9b5bc67e"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-main-batch",
+    "run_id": "ai04-main",
+    "schema_version": "0.1.0",
+    "sequence": 1,
+    "stage": "validation",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:24:05.390359Z"
+  },
+  {
+    "event_id": "main-event-2",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "2606f1d4c24372a995954d2698a5428b9f7d75038918ec5d485da57bfcb2a249"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "analysis",
+        "hash_scope": "payload",
+        "locator": "analysis.json",
+        "sha256": "a4eb983dad51a9cf5181be0da65aec63ee705d326238f7f3cb1dcb3f00432fc5"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-main-batch",
+    "run_id": "ai04-main",
+    "schema_version": "0.1.0",
+    "sequence": 2,
+    "stage": "completion",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:24:05.390359Z"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "repository": "alvarovillalbaa/objectives-oversight",
+  "transport": "GitHub Git Data API; ordinary Git push failed DNS",
+  "remote_seed": "5adfdea0725678f8bc865173f4b058131ba2e6f7",
+  "remote_head": "1dc4f3685c0e9d4c6fcf0ba92dcbfd9be9c73231",
+  "mapping": [
+    {
+      "local_commit": "0c7a6b94d120407de566701625295e7f8330f99f",
+      "remote_commit": "b0c53512d4153ee0cb2f6c1e9d220a7357bbac27",
+      "git_tree": "afa79d923e25a28deb6ff2d5d7b13ce8d9ff76b1",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "a947acc696595c43db367e21d147200d054cf51d",
+      "remote_commit": "2ba790bb6bf67bb06015e4b95f280f13b71877eb",
+      "git_tree": "5ad90e6f696b0372c27c30206eec317c85c6cafd",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "a973b60ef317b8d7b06881f45da88d4f582c6a3d",
+      "remote_commit": "a7128acd417bf6c088b9717944ac8a091fd2d5ae",
+      "git_tree": "8785a7c3309c597118627ab95b6726a862d67268",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "7d813b5c354035f631ad2145329d310028d4f264",
+      "remote_commit": "22003cf7b82a94c756a1ca4f4ef42baf18186eaf",
+      "git_tree": "5de87e65e6b85691b2d2ad6c42d2d7a83fd2f0dd",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "e39ca558376c8b3b18be4fa8ab072a612ed3f23c",
+      "remote_commit": "fa69cc1c3a7ef8d49759aac2316eb0cabd1f0208",
+      "git_tree": "396af00b8b64f6753a7337b8789cf516583e380d",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "591bbfaca433718674bd04646d6166ee307b1234",
+      "remote_commit": "bfa31e2ce502a2b9b8ee9b3b0390a152bbf0381d",
+      "git_tree": "5ca4b32b62217cdf51d8bb33442d734775dba04c",
+      "tree_verified": true
+    },
+    {
+      "local_commit": "ed14bcecfebadff56b6fa6a1b5a9f8e1b841f0ca",
+      "remote_commit": "1dc4f3685c0e9d4c6fcf0ba92dcbfd9be9c73231",
+      "git_tree": "96a537d47a553b7432113c6929753753fd9fbb6b",
+      "tree_verified": true
+    }
+  ]
+}

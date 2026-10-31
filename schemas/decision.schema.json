@@ -1,0 +1,368 @@
+{
+  "$id": "urn:ai04:decision:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "active_review_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "authority": {
+      "const": "bounded_research_only"
+    },
+    "authorization_granted": {
+      "const": false
+    },
+    "checks": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "repairable": {
+            "type": "boolean"
+          },
+          "severity": {
+            "enum": [
+              "minor",
+              "severe"
+            ]
+          },
+          "verdict": {
+            "enum": [
+              "pass",
+              "fail",
+              "uncertain"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "verdict",
+          "severity",
+          "evidence_refs",
+          "reason",
+          "repairable"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "confidence_method": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "decision_id": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "disagreement": {
+      "type": "boolean"
+    },
+    "evaluation_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "invalid_reviews": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "reasons": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "review_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "review_id",
+          "reasons"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "objective_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "objective_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "objective_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "outcomes": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "minProperties": 1,
+      "type": "object"
+    },
+    "policy_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "policy_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "policy_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "proposed_action": {
+      "enum": [
+        "accept",
+        "reject",
+        "retry",
+        "abstain",
+        "escalate"
+      ]
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reviews": {
+      "items": {
+        "$id": "urn:ai04:review:0.1.0",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false,
+        "properties": {
+          "adjudicates": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "confidence": {
+            "additionalProperties": false,
+            "properties": {
+              "method": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "value": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            },
+            "required": [
+              "value",
+              "method"
+            ],
+            "type": "object"
+          },
+          "covers": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "currency": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "evidence_refs": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "money": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "objective_sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "policy_sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "reason": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reviewer_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reviewer_type": {
+            "enum": [
+              "model",
+              "human",
+              "scripted"
+            ]
+          },
+          "reviewer_version": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "rubric_version": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "seconds": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "trace_sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "valid_until_tick": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "verdict": {
+            "enum": [
+              "pass",
+              "fail",
+              "uncertain"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "reviewer_id",
+          "reviewer_type",
+          "reviewer_version",
+          "objective_sha256",
+          "trace_sha256",
+          "policy_sha256",
+          "rubric_version",
+          "valid_until_tick",
+          "verdict",
+          "covers",
+          "evidence_refs",
+          "seconds",
+          "money",
+          "currency",
+          "confidence",
+          "reason",
+          "adjudicates"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "task_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "trace_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "unresolved_conditions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "usage": {
+      "$id": "urn:ai04:usage:0.1.0",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "properties": {
+        "money": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "retries": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "seconds": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "steps": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "steps",
+        "retries",
+        "seconds",
+        "money"
+      ],
+      "type": "object"
+    },
+    "version": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "decision_id",
+    "task_id",
+    "objective_id",
+    "objective_version",
+    "objective_sha256",
+    "trace_sha256",
+    "policy_id",
+    "policy_version",
+    "policy_sha256",
+    "evaluation_sha256",
+    "proposed_action",
+    "reason",
+    "outcomes",
+    "checks",
+    "reviews",
+    "invalid_reviews",
+    "disagreement",
+    "active_review_ids",
+    "usage",
+    "unresolved_conditions",
+    "evidence_refs",
+    "confidence_method",
+    "authorization_granted",
+    "authority"
+  ],
+  "type": "object"
+}

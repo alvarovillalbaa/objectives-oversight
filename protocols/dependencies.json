@@ -1,0 +1,12 @@
+{
+  "distribution_versions": {
+    "attrs": "23.1.0",
+    "jsonschema": "4.24.0",
+    "jsonschema-specifications": "2023.7.1",
+    "referencing": "0.30.2",
+    "rpds-py": "0.30.0"
+  },
+  "installation": "existing read-only packages; fresh installation unverified",
+  "python": "3.12.14",
+  "research_contracts": "0.1.0"
+}

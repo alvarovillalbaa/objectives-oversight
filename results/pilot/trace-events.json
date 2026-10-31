@@ -1,0 +1,86 @@
+[
+  {
+    "event_id": "pilot-event-0",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-pilot-batch",
+    "run_id": "ai04-pilot",
+    "schema_version": "0.1.0",
+    "sequence": 0,
+    "stage": "observation_received",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:21:13.265197Z"
+  },
+  {
+    "event_id": "pilot-event-1",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "decisions",
+        "hash_scope": "payload",
+        "locator": "decisions.json",
+        "sha256": "bc637b909a47c0893e66408520db1b790b169fbb2043accabf2f06a0957a1d35"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-pilot-batch",
+    "run_id": "ai04-pilot",
+    "schema_version": "0.1.0",
+    "sequence": 1,
+    "stage": "validation",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:21:13.265197Z"
+  },
+  {
+    "event_id": "pilot-event-2",
+    "input_refs": [
+      {
+        "artifact_id": "dataset",
+        "hash_scope": "payload",
+        "locator": "dataset.json",
+        "sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e"
+      }
+    ],
+    "message": "Recorded synthetic batch artifact; no execution authority",
+    "output_refs": [
+      {
+        "artifact_id": "analysis",
+        "hash_scope": "payload",
+        "locator": "analysis.json",
+        "sha256": "9d4efb818c44b2f56a042514b29714521e09aff1cb5d085d1bb41ec0a025a437"
+      }
+    ],
+    "redaction": "synthetic_no_redaction_needed",
+    "request_id": "ai04-pilot-batch",
+    "run_id": "ai04-pilot",
+    "schema_version": "0.1.0",
+    "sequence": 2,
+    "stage": "completion",
+    "status": "ok",
+    "timestamp": "2026-10-31T18:21:13.265197Z"
+  }
+]

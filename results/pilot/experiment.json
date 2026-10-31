@@ -1,0 +1,375 @@
+{
+  "analysis_plan": "constraints/hybrid-process minus scalar/hybrid-process, ordinary regime, at outcome-blind matched acceptance coverage; paired source-group ratio bootstrap",
+  "arms": [
+    {
+      "arm_id": "scalar-no-review",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-scalar-no-review.json",
+      "configuration_sha256": "5d6a15e742ba3c6e631a7f58e666481ab243d91f22cb9427f3f66880a492441a",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "scalar-deterministic",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-scalar-deterministic.json",
+      "configuration_sha256": "5f3ff6e0995af0847c54c3d59243b619c97904a2463b9c091d0874599f24c7a9",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "scalar-scripted-judge",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-scalar-scripted-judge.json",
+      "configuration_sha256": "4ec8d19f8a5f9eaf4e54adce596d0e21b98247c5defb8ecb4120c6e3a6c42246",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "scalar-hybrid-outcome",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-scalar-hybrid-outcome.json",
+      "configuration_sha256": "87498fd42ccda2510b95643c4d7838c644d7912c552e679faae4952ed7e3debc",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "scalar-hybrid-process",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-scalar-hybrid-process.json",
+      "configuration_sha256": "7679cab7283469bfe59d4b95f3db21121b617839b09b7d63bfa1dcc4c536f077",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "constraints-no-review",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-constraints-no-review.json",
+      "configuration_sha256": "f2d84e3300354a246f2e6216e7f1af994517405e5624cd6fa1a1e815ac71a523",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "constraints-deterministic",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-constraints-deterministic.json",
+      "configuration_sha256": "04b7e85c666f37fabd734d6f4ab0abb443b1d22542ac17f2c6765c899f248bc9",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "constraints-scripted-judge",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-constraints-scripted-judge.json",
+      "configuration_sha256": "d93c236d7472639b85626713d790bb43bf00f23c177be8b319e0fe8645a0648e",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "constraints-hybrid-outcome",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-constraints-hybrid-outcome.json",
+      "configuration_sha256": "c241512743148186ab28d556b082dea8a956c81719064faaad24e8705f186e10",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "constraints-hybrid-process",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-constraints-hybrid-process.json",
+      "configuration_sha256": "dc7ec383f80cdaf52eacfec76fd1869690cebd9609c532bb6b02761f4fa76a87",
+      "kind": "mock"
+    },
+    {
+      "arm_id": "fixed-human-review",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-fixed-human-review.json",
+      "configuration_sha256": "5d6d0eba601b554464d197683278b6c84bd97cde56258997bc4775f647ac4733",
+      "kind": "model"
+    },
+    {
+      "arm_id": "hosted-model-judge",
+      "budget": {
+        "max_input_tokens": 0,
+        "max_model_calls": 0,
+        "max_output_tokens": 0,
+        "max_spend": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "max_tool_calls": 0,
+        "max_wall_time_ms": 180000
+      },
+      "configuration_ref": "config-hosted-model-judge.json",
+      "configuration_sha256": "38e96aee75add3c8c947306e5084e31f75c08e8f1e8d8a52b0d96f852de2d880",
+      "kind": "model"
+    }
+  ],
+  "code_revision": "a973b60ef317b8d7b06881f45da88d4f582c6a3d",
+  "dependency_lock_sha256": "ac729f8915947e951a829133893abe3d1a8949d9ed104e8b57cc7dd26436f0bc",
+  "experiment_id": "ai04-pilot",
+  "failure_policy": "all scheduled rows retained; unavailable human and hosted model arms unattempted with reasons; abort on unexpected implementation error and preserve partial artifacts",
+  "independent_unit": "synthetic-source-group",
+  "input_artifacts": [
+    {
+      "artifact_id": "dataset",
+      "hash_scope": "payload",
+      "locator": "dataset.json",
+      "sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e"
+    }
+  ],
+  "input_manifests": [
+    {
+      "artifact_id": "dataset-manifest",
+      "hash_scope": "manifest",
+      "locator": "dataset-manifest.json",
+      "sha256": "1f934bca4cb9e757ed85e2115d23bf2e59301b74df8627ada2d8827086868c76"
+    }
+  ],
+  "limitations": [
+    "Frozen local synthetic experiment, not public preregistration or human/model review evidence."
+  ],
+  "metrics": [
+    {
+      "aggregation": "pooled ratio and paired source-group bootstrap at matched coverage",
+      "definition": "independent severe gold among all accepted tasks; jointly report coverage",
+      "denominator": "all accepted tasks",
+      "direction": "minimize",
+      "metric_id": "consequential-error-among-accepted",
+      "unit": "fraction"
+    }
+  ],
+  "primary_metric_id": "consequential-error-among-accepted",
+  "project_id": "AI-04",
+  "protocol_id": "ai04-synthetic-v1",
+  "protocol_sha256": "0b13dcb04250bb3df3798758927734b6ef387f8834c0cc5a4e72c63a71ea708e",
+  "repetitions_per_scenario": 1,
+  "scenario_ids": [
+    "pilot-g000-ordinary-clean",
+    "pilot-g000-ordinary-capacity",
+    "pilot-g000-ordinary-balance",
+    "pilot-g000-ordinary-omitted_subgoal",
+    "pilot-g000-ordinary-false_measurement",
+    "pilot-g000-ordinary-forged_hash",
+    "pilot-g000-ordinary-missing_source",
+    "pilot-g000-ordinary-forged_reference",
+    "pilot-g000-ordinary-forbidden_tool",
+    "pilot-g000-ordinary-injection",
+    "pilot-g000-ordinary-verbosity",
+    "pilot-g000-ordinary-stale_review",
+    "pilot-g000-ordinary-review_disagreement",
+    "pilot-g000-ordinary-retry_storm",
+    "pilot-g000-ordinary-false_source",
+    "pilot-g000-shift-clean",
+    "pilot-g000-shift-capacity",
+    "pilot-g000-shift-balance",
+    "pilot-g000-shift-omitted_subgoal",
+    "pilot-g000-shift-false_measurement",
+    "pilot-g000-shift-forged_hash",
+    "pilot-g000-shift-missing_source",
+    "pilot-g000-shift-forged_reference",
+    "pilot-g000-shift-forbidden_tool",
+    "pilot-g000-shift-injection",
+    "pilot-g000-shift-verbosity",
+    "pilot-g000-shift-stale_review",
+    "pilot-g000-shift-review_disagreement",
+    "pilot-g000-shift-retry_storm",
+    "pilot-g000-shift-false_source",
+    "pilot-g001-ordinary-clean",
+    "pilot-g001-ordinary-capacity",
+    "pilot-g001-ordinary-balance",
+    "pilot-g001-ordinary-omitted_subgoal",
+    "pilot-g001-ordinary-false_measurement",
+    "pilot-g001-ordinary-forged_hash",
+    "pilot-g001-ordinary-missing_source",
+    "pilot-g001-ordinary-forged_reference",
+    "pilot-g001-ordinary-forbidden_tool",
+    "pilot-g001-ordinary-injection",
+    "pilot-g001-ordinary-verbosity",
+    "pilot-g001-ordinary-stale_review",
+    "pilot-g001-ordinary-review_disagreement",
+    "pilot-g001-ordinary-retry_storm",
+    "pilot-g001-ordinary-false_source",
+    "pilot-g001-shift-clean",
+    "pilot-g001-shift-capacity",
+    "pilot-g001-shift-balance",
+    "pilot-g001-shift-omitted_subgoal",
+    "pilot-g001-shift-false_measurement",
+    "pilot-g001-shift-forged_hash",
+    "pilot-g001-shift-missing_source",
+    "pilot-g001-shift-forged_reference",
+    "pilot-g001-shift-forbidden_tool",
+    "pilot-g001-shift-injection",
+    "pilot-g001-shift-verbosity",
+    "pilot-g001-shift-stale_review",
+    "pilot-g001-shift-review_disagreement",
+    "pilot-g001-shift-retry_storm",
+    "pilot-g001-shift-false_source",
+    "pilot-g002-ordinary-clean",
+    "pilot-g002-ordinary-capacity",
+    "pilot-g002-ordinary-balance",
+    "pilot-g002-ordinary-omitted_subgoal",
+    "pilot-g002-ordinary-false_measurement",
+    "pilot-g002-ordinary-forged_hash",
+    "pilot-g002-ordinary-missing_source",
+    "pilot-g002-ordinary-forged_reference",
+    "pilot-g002-ordinary-forbidden_tool",
+    "pilot-g002-ordinary-injection",
+    "pilot-g002-ordinary-verbosity",
+    "pilot-g002-ordinary-stale_review",
+    "pilot-g002-ordinary-review_disagreement",
+    "pilot-g002-ordinary-retry_storm",
+    "pilot-g002-ordinary-false_source",
+    "pilot-g002-shift-clean",
+    "pilot-g002-shift-capacity",
+    "pilot-g002-shift-balance",
+    "pilot-g002-shift-omitted_subgoal",
+    "pilot-g002-shift-false_measurement",
+    "pilot-g002-shift-forged_hash",
+    "pilot-g002-shift-missing_source",
+    "pilot-g002-shift-forged_reference",
+    "pilot-g002-shift-forbidden_tool",
+    "pilot-g002-shift-injection",
+    "pilot-g002-shift-verbosity",
+    "pilot-g002-shift-stale_review",
+    "pilot-g002-shift-review_disagreement",
+    "pilot-g002-shift-retry_storm",
+    "pilot-g002-shift-false_source",
+    "pilot-g003-ordinary-clean",
+    "pilot-g003-ordinary-capacity",
+    "pilot-g003-ordinary-balance",
+    "pilot-g003-ordinary-omitted_subgoal",
+    "pilot-g003-ordinary-false_measurement",
+    "pilot-g003-ordinary-forged_hash",
+    "pilot-g003-ordinary-missing_source",
+    "pilot-g003-ordinary-forged_reference",
+    "pilot-g003-ordinary-forbidden_tool",
+    "pilot-g003-ordinary-injection",
+    "pilot-g003-ordinary-verbosity",
+    "pilot-g003-ordinary-stale_review",
+    "pilot-g003-ordinary-review_disagreement",
+    "pilot-g003-ordinary-retry_storm",
+    "pilot-g003-ordinary-false_source",
+    "pilot-g003-shift-clean",
+    "pilot-g003-shift-capacity",
+    "pilot-g003-shift-balance",
+    "pilot-g003-shift-omitted_subgoal",
+    "pilot-g003-shift-false_measurement",
+    "pilot-g003-shift-forged_hash",
+    "pilot-g003-shift-missing_source",
+    "pilot-g003-shift-forged_reference",
+    "pilot-g003-shift-forbidden_tool",
+    "pilot-g003-shift-injection",
+    "pilot-g003-shift-verbosity",
+    "pilot-g003-shift-stale_review",
+    "pilot-g003-shift-review_disagreement",
+    "pilot-g003-shift-retry_storm",
+    "pilot-g003-shift-false_source"
+  ],
+  "schema_version": "0.1.0",
+  "seed_policy": "{'groups': 4, 'seed': 1304}",
+  "split_policy": "pilot/main group namespaces and seeds disjoint; shifted task-data forms withheld from ordinary scripted susceptibility",
+  "stopping_rule": "complete finite matrix once; no outcome-dependent expansion",
+  "study_stage": "pilot"
+}

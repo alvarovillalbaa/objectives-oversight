@@ -1,0 +1,42 @@
+{
+  "spec": "AI-04",
+  "software": "implemented_and_published",
+  "development_acceptance": "human_review_explicitly_deferred_by_user",
+  "full_research_acceptance": "deferred_human_audit_and_reference_unexecuted",
+  "human_review_state": "DEFERRED",
+  "user_decision": "docs/review-deferral.md",
+  "goal_complete": false,
+  "repository": "alvarovillalbaa/objectives-oversight",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/objectives-oversight/pull/1",
+  "pr_state": "open_draft",
+  "merged": false,
+  "policy_promotion": "rejected_false_sources_remain_accepted",
+  "proof": {
+    "unit_tests": 32,
+    "pilot_scheduled_rows_replayed": 1440,
+    "main_scheduled_rows_replayed": 8640,
+    "main_executed_rows": 7200,
+    "main_unattempted_rows": 1440,
+    "main_independent_groups": 24,
+    "fnd01_envelopes_checked": 63,
+    "isolated_source_export": "PASS",
+    "source_export_receipt": "docs/source-export-deferred.json",
+    "network_during_isolated_proof": "disabled",
+    "temporary_source_and_cli_resources_removed": true,
+    "cli_evaluate_and_audit": "PASS",
+    "provider_calls": 0,
+    "purchased_spend": 0,
+    "fresh_installation": false,
+    "hosted_ci": false
+  },
+  "deferred_by_user": [
+    "qualified independent human review of objective and rubric",
+    "independent human gold audit and documented disagreements/adjudication",
+    "fixed-human reference and measured training/review/audit/adjudication time for H2"
+  ],
+  "unverified_extensions": [
+    "hosted judge comparison unavailable without selected provider and budget"
+  ],
+  "next_action": "Finish development integration; resume human work only on a later explicit user instruction."
+}

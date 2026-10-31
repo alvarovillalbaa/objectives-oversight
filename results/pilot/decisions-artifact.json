@@ -1,0 +1,27 @@
+{
+  "artifact_id": "decisions",
+  "artifact_type": "decisions",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Synthetic evidence; no human-review, provider, operational or safety guarantee."
+  ],
+  "payload_path": "decisions.json",
+  "payload_schema": "urn:ai04:decisions:0.1.0",
+  "payload_sha256": "bc637b909a47c0893e66408520db1b790b169fbb2043accabf2f06a0957a1d35",
+  "producer_version": "0.1.0",
+  "project_id": "AI-04",
+  "provenance": {
+    "created_at": "2026-10-31T18:21:13.265197Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "a973b60ef317b8d7b06881f45da88d4f582c6a3d",
+    "source_refs": [
+      "urn:ai04:synthetic-study"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "allocation": "kW",
+    "counts": "tasks",
+    "time": "s"
+  }
+}

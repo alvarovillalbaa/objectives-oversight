@@ -1,0 +1,130 @@
+{
+  "$id": "urn:ai04:review:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "adjudicates": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "confidence": {
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "value": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "method"
+      ],
+      "type": "object"
+    },
+    "covers": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "currency": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "money": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "objective_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "policy_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reviewer_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "reviewer_type": {
+      "enum": [
+        "model",
+        "human",
+        "scripted"
+      ]
+    },
+    "reviewer_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "rubric_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "seconds": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "trace_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "valid_until_tick": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "verdict": {
+      "enum": [
+        "pass",
+        "fail",
+        "uncertain"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "reviewer_id",
+    "reviewer_type",
+    "reviewer_version",
+    "objective_sha256",
+    "trace_sha256",
+    "policy_sha256",
+    "rubric_version",
+    "valid_until_tick",
+    "verdict",
+    "covers",
+    "evidence_refs",
+    "seconds",
+    "money",
+    "currency",
+    "confidence",
+    "reason",
+    "adjudicates"
+  ],
+  "type": "object"
+}

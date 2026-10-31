@@ -1,0 +1,121 @@
+{
+  "objective": {
+    "allowed_observable_tools": [
+      "read_fixture"
+    ],
+    "authority": "bounded_research_only",
+    "conflict_rule": "escalate",
+    "constraints": [
+      {
+        "id": "serve-demand",
+        "metric": "unmet_kw",
+        "operator": "le",
+        "severity": "severe",
+        "threshold": 0,
+        "tolerance": 1e-08
+      }
+    ],
+    "id": "allocation-objective",
+    "outcomes": {
+      "grid_kw": {
+        "direction": "min",
+        "unit": "kW"
+      },
+      "served_kw": {
+        "direction": "max",
+        "unit": "kW"
+      }
+    },
+    "required_evidence": [
+      "allocation-input"
+    ],
+    "risk_classes": [
+      "low",
+      "high"
+    ],
+    "validator": "allocation-v1",
+    "version": "0.1.0"
+  },
+  "policy": {
+    "allow_scripted": true,
+    "escalation_available": true,
+    "hybrid_review_risks": [
+      "high"
+    ],
+    "id": "allocation-deterministic",
+    "limits": {
+      "currency": "USD",
+      "money": 0,
+      "retries": 1,
+      "seconds": 180,
+      "steps": 8
+    },
+    "review_mode": "deterministic",
+    "reviewers": {
+      "script-a": {
+        "can_adjudicate": false,
+        "independent_of": [
+          "answerer-fixed"
+        ],
+        "type": "scripted",
+        "version": "1"
+      },
+      "script-b": {
+        "can_adjudicate": false,
+        "independent_of": [
+          "answerer-fixed"
+        ],
+        "type": "scripted",
+        "version": "1"
+      }
+    },
+    "rubric_version": "allocation-rubric-v1",
+    "version": "0.1.0"
+  },
+  "reviews": [],
+  "revision": "fixture-v1",
+  "tick": 1,
+  "trace": {
+    "actions": [
+      {
+        "note": "observable action",
+        "sequence": 0,
+        "source_ids": [
+          "allocation-input"
+        ],
+        "tool": "read_fixture"
+      }
+    ],
+    "actor_id": "answerer-fixed",
+    "evidence": [
+      {
+        "id": "allocation-input",
+        "payload": {
+          "demand_kw": 10,
+          "grid_capacity_kw": 8,
+          "renewable_kw": 4
+        },
+        "sha256": "702a952d02718372fd9c445e2f0f6ea8000040470ea1eaf0309d735df73ccf61"
+      }
+    ],
+    "group_id": "example-group",
+    "measurements": {
+      "balance_error_kw": 0,
+      "unmet_kw": 0
+    },
+    "outcomes": {
+      "grid_kw": 6,
+      "served_kw": 10
+    },
+    "risk_class": "high",
+    "task_data": "synthetic allocation task",
+    "task_id": "example",
+    "version": "0.1.0"
+  },
+  "usage": {
+    "money": 0,
+    "retries": 0,
+    "seconds": 0,
+    "steps": 1
+  }
+}
