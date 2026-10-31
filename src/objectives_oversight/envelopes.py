@@ -11,7 +11,7 @@ from .io import require, write
 def artifact(directory, name, payload, revision, created_at):
     directory = Path(directory)
     path = directory / (name + ".json")
-    write(path, payload)
+    write(path, payload, compact=True)
     document = {"schema_version": "0.1.0", "artifact_id": name, "project_id": "AI-04",
         "artifact_type": name, "producer_version": "0.1.0", "payload_path": path.name,
         "payload_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),

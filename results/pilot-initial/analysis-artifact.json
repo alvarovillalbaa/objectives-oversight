@@ -1,0 +1,27 @@
+{
+  "artifact_id": "analysis",
+  "artifact_type": "analysis",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Synthetic evidence; no human-review, provider, operational or safety guarantee."
+  ],
+  "payload_path": "analysis.json",
+  "payload_schema": "urn:ai04:analysis:0.1.0",
+  "payload_sha256": "f8e6da32d90fa233dd7dd9e6f76b39ae8d3fb32204feb111122cb99ee5c29ea6",
+  "producer_version": "0.1.0",
+  "project_id": "AI-04",
+  "provenance": {
+    "created_at": "2026-10-31T18:19:45.431795Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "0c7a6b94d120407de566701625295e7f8330f99f",
+    "source_refs": [
+      "urn:ai04:synthetic-study"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "allocation": "kW",
+    "counts": "tasks",
+    "time": "s"
+  }
+}

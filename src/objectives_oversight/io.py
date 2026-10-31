@@ -32,8 +32,8 @@ def read(path):
     return json.loads(Path(path).read_text(), object_pairs_hook=_pairs, parse_constant=invalid)
 
 
-def write(path, value):
+def write(path, value, *, compact=False):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("x") as stream:
-        stream.write(json.dumps(value, sort_keys=True, indent=2, allow_nan=False) + "\n")
+        stream.write(json.dumps(value, sort_keys=True, indent=None if compact else 2, allow_nan=False) + "\n")
