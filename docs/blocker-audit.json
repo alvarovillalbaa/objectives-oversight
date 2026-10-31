@@ -1,0 +1,30 @@
+{
+  "spec": "AI-04",
+  "checked_at": "2026-10-31T18:36:26Z",
+  "condition": "qualified_human_audit_and_measured_reference_unavailable",
+  "consecutive_goal_turns_with_same_condition": 3,
+  "requirements": {
+    "spec_section_4": "Independent domain-competent gold reviewers, explicit rubrics and adjudication",
+    "spec_section_5": "Fixed-human reference on the same tasks",
+    "spec_section_6_H2": "Measured training, repeated review, audit and adjudication time",
+    "G03": "Accepted-case independent audit with disagreement disclosure"
+  },
+  "authoritative_checks": {
+    "inspected_local_head": "2e21f836aaecb491d46c70fd8aba8fdedd15c415",
+    "inspected_remote_head": "779dd91fc21ec6b2d386798af9976ce054826806",
+    "identical_git_tree": "e76577cc11f67f57cdd65497857e1040ac10919e",
+    "pr": "https://github.com/alvarovillalbaa/objectives-oversight/pull/1",
+    "pr_state": "open_draft",
+    "pr_comments_or_reviews": 0,
+    "workflow_runs_at_inspected_head": 0,
+    "assignments_per_rater": 408,
+    "rater_A_filled_identity_verdict_time": [0, 0, 0],
+    "rater_B_filled_identity_verdict_time": [0, 0, 0],
+    "qualified_reviewer_registry": [],
+    "active_human_job_or_process": "none established; unfilled files are not a running job"
+  },
+  "safe_work_completed": "Software, frozen synthetic comparison, independent arithmetic checks, source proof, exact-tree publication and corrected documented replay command",
+  "remaining_dependency": "User-provided qualified reviewer identities and a real review budget, followed by actual independent ratings and timed reference execution",
+  "automatic_substitution": "Not permitted: author, scripted or model outputs cannot stand in for measured human evidence",
+  "scope_preserved": "No second spec, new provider, installation, production use or merge initiated"
+}
