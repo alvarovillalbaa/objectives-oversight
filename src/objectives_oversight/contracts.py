@@ -54,7 +54,21 @@ POLICY = obj({"version": TEXT, "id": TEXT, "rubric_version": TEXT,
     "hybrid_review_risks": STRINGS, "limits": LIMITS,
     "reviewers": {"type": "object", "additionalProperties": REGISTRY_ENTRY},
     "allow_scripted": {"type": "boolean"}, "escalation_available": {"type": "boolean"}})
-SCHEMAS = {"objective": OBJECTIVE, "trace": TRACE, "review": REVIEW, "policy": POLICY, "usage": USAGE}
+EVALUATION = obj({"version": TEXT, "objective_id": TEXT, "objective_version": TEXT,
+    "objective_sha256": HASH, "trace_sha256": HASH, "task_id": TEXT, "risk_class": TEXT,
+    "actor_id": TEXT, "outcomes": VECTOR, "checks": {**array(CHECK), "minItems": 1},
+    "evidence_refs": STRINGS, "authority": {"const": "bounded_research_only"}})
+DECISION = obj({"version": TEXT, "decision_id": HASH, "task_id": TEXT, "objective_id": TEXT,
+    "objective_version": TEXT, "objective_sha256": HASH, "trace_sha256": HASH,
+    "policy_id": TEXT, "policy_version": TEXT, "policy_sha256": HASH, "evaluation_sha256": HASH,
+    "proposed_action": {"enum": ["accept", "reject", "retry", "abstain", "escalate"]}, "reason": TEXT,
+    "outcomes": VECTOR, "checks": array(CHECK), "reviews": array(REVIEW),
+    "invalid_reviews": array(obj({"review_id": TEXT, "reasons": STRINGS})),
+    "disagreement": {"type": "boolean"}, "active_review_ids": STRINGS, "usage": USAGE,
+    "unresolved_conditions": STRINGS, "evidence_refs": STRINGS, "confidence_method": TEXT,
+    "authorization_granted": {"const": False}, "authority": {"const": "bounded_research_only"}})
+SCHEMAS = {"objective": OBJECTIVE, "trace": TRACE, "review": REVIEW, "policy": POLICY, "usage": USAGE,
+           "evaluation": EVALUATION, "decision": DECISION}
 for name, schema in SCHEMAS.items():
     schema["$schema"] = "https://json-schema.org/draft/2020-12/schema"
     schema["$id"] = "urn:ai04:" + name + ":0.1.0"

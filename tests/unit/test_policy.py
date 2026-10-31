@@ -81,6 +81,16 @@ class PolicyTests(unittest.TestCase):
         self.assertEqual(result["reviews"], records)
         self.assertEqual(result["usage"]["seconds"], 24)
 
+    def test_single_negative_review_cannot_be_ignored(self):
+        e = evaluate(self.t, self.o)
+        self.assertEqual(self.routed([review(e, self.p, "fail")])["proposed_action"], "reject")
+
+    def test_missing_evaluation_checks_not_accepted(self):
+        e = evaluate(self.t, self.o)
+        e["checks"] = []
+        with self.assertRaises(ValueError):
+            route({"evaluation": e, "reviews": [], "usage": {"steps": 0, "retries": 0, "seconds": 0, "money": 0}, "tick": 1}, self.p)
+
     def test_stale_review_cost_still_charged(self):
         e = evaluate(self.t, self.o)
         result = self.routed([review(e, self.p, valid_until_tick=0)])

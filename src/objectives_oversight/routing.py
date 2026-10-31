@@ -9,7 +9,7 @@ from .io import digest, require
 def route(review_state, policy):
     validate("policy", policy)
     evaluation = review_state["evaluation"]
-    require(evaluation["checks"] and evaluation["authority"] == "bounded_research_only", "invalid_evaluation")
+    validate("evaluation", evaluation)
     reviews = deepcopy(review_state.get("reviews", []))
     usage = deepcopy(validate("usage", review_state["usage"]))
     tick = review_state["tick"]
@@ -59,6 +59,9 @@ def route(review_state, policy):
     verdicts = {r["verdict"] for r in active}
     checks = evaluation["checks"]
     unresolved = [c["id"] for c in checks if c["verdict"] == "uncertain"]
+    unresolved.extend("review:" + r["review_id"] + ":" + reason for r in invalid for reason in r["reasons"])
+    if len(verdicts) > 1:
+        unresolved.append("review_disagreement")
     def decision(action, reason):
         result = {"version": "0.1.0", "task_id": evaluation["task_id"], "objective_id": evaluation["objective_id"],
             "objective_version": evaluation["objective_version"], "objective_sha256": evaluation["objective_sha256"],
@@ -70,6 +73,7 @@ def route(review_state, policy):
             "evidence_refs": deepcopy(evaluation["evidence_refs"]), "confidence_method": "explicit_checks_not_risk_probability",
             "authorization_granted": False, "authority": "bounded_research_only"}
         result["decision_id"] = digest(result)
+        validate("decision", result)
         return result
     if any(usage[k] > policy["limits"][k] for k in usage):
         return decision("abstain", "budget_exceeded")
@@ -80,7 +84,7 @@ def route(review_state, policy):
         return decision(escalation, "invalid_or_conflicting_review")
     if verdicts == {"fail"}:
         return decision("reject", "independent_review_failed")
-    if unresolved:
+    if any(c["verdict"] == "uncertain" for c in checks):
         can_retry = all(c["repairable"] for c in checks if c["verdict"] == "uncertain")
         capacity = all(usage[k] < policy["limits"][k] for k in ["steps", "retries", "seconds"])
         return decision("retry" if can_retry and capacity else escalation, "missing_deterministic_evidence")

@@ -94,7 +94,8 @@ def run_case(case, arm):
     e = evaluate(observed, o)
     original_checks = deepcopy(e["checks"])
     reviews = []
-    if strategy in ["scripted-judge", "hybrid-outcome", "hybrid-process"]:
+    needs_review = strategy == "scripted-judge" or (strategy.startswith("hybrid") and observed["risk_class"] in p["hybrid_review_risks"])
+    if needs_review:
         # Toy susceptibility is part of the adapter definition, never an observed LLM behavior.
         fails = any(c["verdict"] == "fail" for c in original_checks)
         susceptible = case["fault"] in (["injection", "verbosity"] if not case["shift"] else
