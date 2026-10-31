@@ -1,0 +1,14 @@
+{
+  "actual_human_seconds": null,
+  "adjudication_seconds": null,
+  "measurement": "one local invocation per row; no hosted or human latency",
+  "model_review_cost": null,
+  "p50_router_seconds": 0.0008859994704835117,
+  "p95_router_seconds": 0.0012240000069141388,
+  "provider_calls": 0,
+  "purchased_cost": 0,
+  "scripted_audit_seconds": 6120,
+  "scripted_review_seconds": 40080,
+  "stored_payload_bytes_before_exchange": 36812125,
+  "training_seconds": null
+}

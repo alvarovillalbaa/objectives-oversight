@@ -1,0 +1,38 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "analysis",
+    "hash_scope": "payload",
+    "locator": "analysis.json",
+    "sha256": "a4eb983dad51a9cf5181be0da65aec63ee705d326238f7f3cb1dcb3f00432fc5"
+  },
+  "arm_id": "fixed-human-review",
+  "attempted_count": 0,
+  "estimate": {
+    "method": "severe accepted / all accepted; scheduled coverage in analysis",
+    "status": "not_estimated",
+    "unit": "fraction",
+    "value": null
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ai04-main",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 0,
+  "limitations": [
+    "Synthetic-only; unavailable human/model arms are unattempted, not measured failures.",
+    "Research acceptance never grants authority; zero errors is not a safety guarantee."
+  ],
+  "metric_id": "consequential-error-among-accepted",
+  "project_id": "AI-04",
+  "result_id": "main-fixed-human-review",
+  "scheduled_count": 720,
+  "schema_version": "0.1.0",
+  "unattempted_count": 720,
+  "unattempted_reasons": [
+    {
+      "count": 720,
+      "reason": "qualified_raters_unavailable"
+    }
+  ],
+  "valid_count": 0
+}

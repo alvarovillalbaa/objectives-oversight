@@ -1,0 +1,18 @@
+{
+  "actual_human_minutes": null,
+  "attempted": 7200,
+  "cpu_seconds": 7.053778,
+  "dataset_sha256": "3b1fd023797dbe31dd739ecb5cdb7d60db3f5b5fcd6463ff4c8847ea28ac51d8",
+  "elapsed_seconds": 7.152229250059463,
+  "ended_at": "2026-10-31T18:24:12.542703Z",
+  "independent_groups": 24,
+  "note": "Scripted seconds are fixture accounting; actual human time and non-inferiority remain unmeasured.",
+  "provider_calls": 0,
+  "purchased_cost": 0,
+  "python": "3.12.14",
+  "revision": "e39ca558376c8b3b18be4fa8ab072a612ed3f23c",
+  "scheduled": 8640,
+  "scripted_audit_seconds": 6120,
+  "scripted_review_seconds": 40080,
+  "started_at": "2026-10-31T18:24:05.390359Z"
+}
