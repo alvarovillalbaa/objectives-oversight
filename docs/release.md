@@ -46,3 +46,16 @@ review budget, review objectives/rubric, complete independent gold/adjudication,
 and run a frozen fixed-human reference with measured total time. Do not fill
 pending records with author or scripted labels. Any replacement for this scope
 requires an explicit user decision; this audit does not redefine it as complete.
+
+Continuation verification on 2026-10-31 found remote head `e67f7e3` and local
+`0f8feae` sharing Git tree `623f48382673160a7540c27ea79e1bcaeb4edb63`.
+PR #1 remained open/draft with no review submissions or comments. Human packets
+still contained zero completed reviews and no qualified reviewers. This is an
+external evidence gap, not a running job. No human-review waiver was received.
+
+The README's direct `experiments/study.py replay` command failed to import the
+`experiments` namespace. It now invokes `python3.12 -m experiments.study replay`
+from the repository root. That exact module entry point replayed all 1,440 pilot
+and 8,640 main scheduled rows successfully using the existing compatible Python
+environment read-only. Frozen computational inputs and original results were
+unchanged; no dependencies were installed. `git diff --check` passed.

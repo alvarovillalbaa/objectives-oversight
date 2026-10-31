@@ -15,7 +15,7 @@ With research-contracts alongside this checkout and dependencies available:
 export PYTHONPATH=src:../research-contracts/src
 python3.12 -m objectives_oversight evaluate fixtures/example.json /tmp/ai04-example
 python3.12 -m unittest discover -s tests/unit
-python3.12 experiments/study.py replay
+python3.12 -m experiments.study replay
 git diff --check
 ```
 
