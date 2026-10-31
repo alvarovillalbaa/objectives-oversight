@@ -8,9 +8,11 @@ but no repository-creation method. No CI, deployment, dependency installation,
 provider or billing change was made. The local source history, exploratory
 pilot, corrected pilot and final freeze remain intact.
 
-`main` contains the first standalone software commit; `ai04/offline-oversight`
-groups the pilot, correction, protocol freeze, full comparison and release
-evidence. The PR remains draft pending the spec's qualified-human objective/gold
+Local `main` retains the first software commit. Remote `main` contains only a
+repository-initialization README; the full implementation and evidence are in
+[draft PR #1](https://github.com/alvarovillalbaa/objectives-oversight/pull/1) on
+`ai04/offline-oversight`. The PR groups software, pilot, correction, protocol
+freeze, full comparison and release evidence. It remains draft pending qualified-human objective/gold
 audit and human-reference comparison. No merge or operational promotion is
 claimed. The source export at revision 591bbfa passed 32 T2 tests, exact replay
 of 1,440 pilot and 8,640 main scheduled rows, 63 FND-01 checks, independent
@@ -21,6 +23,14 @@ retained for provenance and not additional independent evidence.
 Fresh installation and hosted CI are unverified. Read-only existing validator
 dependencies were used. The numerical policy still accepts false sources in
 both ordinary and shifted fixtures; research and operational gates are distinct.
+
+Ordinary Git push failed DNS. Direct subprocess networking was also unavailable;
+authenticated GitHub API operations succeeded. The empty remote was initialized
+with a README, then seven purpose-grouped local trees were published in order.
+Each blob/tree identity was checked against Git. Remote commits have publication
+timestamps and different IDs; [publication-map.json](publication-map.json)
+preserves their exact correspondence to local computation history. Public
+preregistration is not inferred from these later publication commits.
 
 See [release audit](release.md), [source receipt](source-export.json),
 [report](../reports/research.md) and [pending assignments](../review_adapters/README.md).
