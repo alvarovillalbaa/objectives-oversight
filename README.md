@@ -8,7 +8,8 @@ objective, policy, trace and individual review versions. Recommendations grant
 no runtime authority. Read the [supplied spec](docs/sources/AI-04-objectives-oversight.md)
 and [API contract](docs/references/api.md).
 
-Python 3.11+ and the sibling research-contracts 0.1.0 source are sufficient:
+Use Python 3.11+, research-contracts 0.1.0 and its validator dependencies.
+With research-contracts alongside this checkout and dependencies available:
 
 ```sh
 export PYTHONPATH=src:../research-contracts/src
