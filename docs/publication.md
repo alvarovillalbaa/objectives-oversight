@@ -8,14 +8,18 @@ but no repository-creation method. No CI, deployment, dependency installation,
 provider or billing change was made. The local source history, exploratory
 pilot, corrected pilot and final freeze remain intact.
 
-Local `main` retains the first software commit. Remote `main` contains only a
-repository-initialization README; the full implementation and evidence are in
+The original local implementation history is retained on `ai04/offline-oversight`.
+Remote `main` now contains the full implementation and evidence from
 [PR #1](https://github.com/alvarovillalbaa/objectives-oversight/pull/1) on
-`ai04/offline-oversight`. The PR groups software, pilot, correction, protocol
+`ai04/offline-oversight`. The merged PR groups software, pilot, correction, protocol
 freeze, full comparison and release evidence. It was initially held in draft
 for human review. Alvaro has now [explicitly deferred that work](review-deferral.md),
 allowing development integration while retaining the scientific limits. Actual
-PR/merge state is tracked in release-status.json. No operational promotion is
+PR/merge state is tracked in release-status.json. PR #1 merged at
+2026-10-31T19:16:15Z as `7017782fb771aad3e5d8f68e89db83268e71eef3`.
+The merged Git tree exactly matches local checked revision `8d165c2`.
+The updated [source receipt](source-export-deferred.json) confirms deferred
+human status and passing source verification. No operational promotion is
 claimed. The source export at revision 591bbfa passed 32 T2 tests, exact replay
 of 1,440 pilot and 8,640 main scheduled rows, 63 FND-01 checks, independent
 arithmetic/audit checks and both CLI flows with networking denied. Temporary
@@ -34,5 +38,5 @@ timestamps and different IDs; [publication-map.json](publication-map.json)
 preserves their exact correspondence to local computation history. Public
 preregistration is not inferred from these later publication commits.
 
-See [release audit](release.md), [source receipt](source-export.json),
+See [release audit](release.md), [initial source receipt](source-export.json),
 [report](../reports/research.md) and [pending assignments](../review_adapters/README.md).

@@ -9,6 +9,12 @@ are **DEFERRED**, so full scientific acceptance remains unestablished. The
 deferral removes this development blocker without changing any study outcome.
 Policy promotion still fails on retained false-source errors.
 
+Development delivery is complete: [PR #1](https://github.com/alvarovillalbaa/objectives-oversight/pull/1)
+merged at 2026-10-31T19:16:15Z. Its head and merge tree matched the checked local
+source exactly. Main had no branch protection or required checks; no workflow
+runs or status checks existed at the merged head, so hosted CI is not claimed.
+The explicit human deferral remains in force after integration.
+
 The delivery after deferral was rechecked in a gitless source export:
 [source-export-deferred.json](source-export-deferred.json) records 32 passing T2
 tests, exact pilot/main replay, 63 envelope checks, independent world/audit checks

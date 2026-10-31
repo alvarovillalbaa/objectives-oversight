@@ -1,16 +1,23 @@
 {
   "spec": "AI-04",
-  "software": "implemented_and_published",
+  "software": "merged",
+  "development_complete": true,
   "development_acceptance": "human_review_explicitly_deferred_by_user",
   "full_research_acceptance": "deferred_human_audit_and_reference_unexecuted",
   "human_review_state": "DEFERRED",
   "user_decision": "docs/review-deferral.md",
-  "goal_complete": false,
+  "goal_complete": true,
   "repository": "alvarovillalbaa/objectives-oversight",
   "visibility": "private",
   "pr_url": "https://github.com/alvarovillalbaa/objectives-oversight/pull/1",
-  "pr_state": "open_draft",
-  "merged": false,
+  "pr_state": "closed",
+  "merged": true,
+  "merged_at": "2026-10-31T19:16:15Z",
+  "merge_sha": "7017782fb771aad3e5d8f68e89db83268e71eef3",
+  "merged_head": "ee1d89dd03c2cc1f791d8182e0f495bf1b7f64b1",
+  "audited_local_revision": "8d165c25510acdf94cbf4056b68de46433a8833c",
+  "merged_git_tree": "3e9ee61ccc5d084ee359ba050761807ad8a048f2",
+  "source_tree_identity": "PASS",
   "policy_promotion": "rejected_false_sources_remain_accepted",
   "proof": {
     "unit_tests": 32,
@@ -38,5 +45,5 @@
   "unverified_extensions": [
     "hosted judge comparison unavailable without selected provider and budget"
   ],
-  "next_action": "Finish development integration; resume human work only on a later explicit user instruction."
+  "next_action": "Development delivery complete. Human work stays deferred until a later explicit user instruction with reviewers and budget."
 }
