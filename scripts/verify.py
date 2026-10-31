@@ -120,7 +120,8 @@ def verify():
             sys.argv = original
     return {"status": "PASS", "fnd01_envelopes": envelopes, "source_hashes": "PASS",
         "frozen_inputs": len(frozen["files"]), "independent_world_labels": "PASS", "audit_selection": "PASS",
-        "cli": "PASS", "temporary_cli_resources_removed": True, "human_review": "PENDING"}
+        "cli": "PASS", "temporary_cli_resources_removed": True,
+        "human_review": read(ROOT / "review_adapters/human-pending/status.json")["state"]}
 
 
 if __name__ == "__main__":

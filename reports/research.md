@@ -8,6 +8,10 @@ accepted consequential errors. Real human non-inferiority and reviewer-time
 savings remain untested. This is a numerical software study, not operational
 assurance or evidence of general alignment.
 
+Human collection is [explicitly deferred](../docs/review-deferral.md) by Alvaro
+for the development delivery. The scientific human requirements remain
+unexecuted; this decision does not change the frozen results below.
+
 ## Question and design
 
 The registered primary question compares severe error among accepted tasks for

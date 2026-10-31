@@ -10,10 +10,12 @@ pilot, corrected pilot and final freeze remain intact.
 
 Local `main` retains the first software commit. Remote `main` contains only a
 repository-initialization README; the full implementation and evidence are in
-[draft PR #1](https://github.com/alvarovillalbaa/objectives-oversight/pull/1) on
+[PR #1](https://github.com/alvarovillalbaa/objectives-oversight/pull/1) on
 `ai04/offline-oversight`. The PR groups software, pilot, correction, protocol
-freeze, full comparison and release evidence. It remains draft pending qualified-human objective/gold
-audit and human-reference comparison. No merge or operational promotion is
+freeze, full comparison and release evidence. It was initially held in draft
+for human review. Alvaro has now [explicitly deferred that work](review-deferral.md),
+allowing development integration while retaining the scientific limits. Actual
+PR/merge state is tracked in release-status.json. No operational promotion is
 claimed. The source export at revision 591bbfa passed 32 T2 tests, exact replay
 of 1,440 pilot and 8,640 main scheduled rows, 63 FND-01 checks, independent
 arithmetic/audit checks and both CLI flows with networking denied. Temporary

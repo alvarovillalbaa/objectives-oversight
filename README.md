@@ -23,3 +23,5 @@ Outputs require a new directory. No provider, database, installation or external
 write is needed. Study reviewers are explicitly scripted; human review and hosted
 judge effects require actual reviewers and a separate measured budget. The
 [release audit](docs/release.md) distinguishes software proof from research gates.
+Human review is [explicitly deferred](docs/review-deferral.md) for this development
+delivery; the packets remain unfilled and H2 is unmeasured.

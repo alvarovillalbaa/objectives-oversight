@@ -1,7 +1,10 @@
 {
   "spec": "AI-04",
   "software": "implemented_and_published",
-  "full_research_acceptance": "pending_qualified_human_audit_and_reference",
+  "development_acceptance": "human_review_explicitly_deferred_by_user",
+  "full_research_acceptance": "deferred_human_audit_and_reference_unexecuted",
+  "human_review_state": "DEFERRED",
+  "user_decision": "docs/review-deferral.md",
   "goal_complete": false,
   "repository": "alvarovillalbaa/objectives-oversight",
   "visibility": "private",
@@ -26,11 +29,13 @@
     "fresh_installation": false,
     "hosted_ci": false
   },
-  "pending": [
+  "deferred_by_user": [
     "qualified independent human review of objective and rubric",
     "independent human gold audit and documented disagreements/adjudication",
-    "fixed-human reference and measured training/review/audit/adjudication time for H2",
+    "fixed-human reference and measured training/review/audit/adjudication time for H2"
+  ],
+  "unverified_extensions": [
     "hosted judge comparison unavailable without selected provider and budget"
   ],
-  "next_action": "Obtain qualified reviewer identities and a real review budget; never substitute scripted or author labels for human evidence."
+  "next_action": "Finish development integration; resume human work only on a later explicit user instruction."
 }

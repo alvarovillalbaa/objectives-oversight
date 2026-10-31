@@ -2,6 +2,10 @@
 
 Last updated: 2026-10-31
 
+Human collection is **DEFERRED** by [Alvaro's explicit decision](../docs/review-deferral.md).
+The existing `human-pending/` path retains the prepared packets and original
+linkage; its status records the deferral. No assignments are completed.
+
 The local CLI accepts review JSON conforming to `schemas/review.schema.json`.
 Register reviewer type, exact version, declared independence and adjudication
 authority in the governing policy first. Include objective/trace/policy digests,

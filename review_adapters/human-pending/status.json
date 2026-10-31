@@ -4,6 +4,8 @@
   "authority": "unfilled protocol only; do not represent as human evidence or permission",
   "completed_reviews": 0,
   "qualified_reviewers": [],
-  "state": "PENDING",
+  "state": "DEFERRED",
+  "decision_ref": "docs/review-deferral.md",
+  "reason": "User explicitly postponed reviewers on 2026-10-31; no human evidence is claimed",
   "training_seconds": null
 }
