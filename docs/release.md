@@ -9,6 +9,12 @@ are **DEFERRED**, so full scientific acceptance remains unestablished. The
 deferral removes this development blocker without changing any study outcome.
 Policy promotion still fails on retained false-source errors.
 
+The delivery after deferral was rechecked in a gitless source export:
+[source-export-deferred.json](source-export-deferred.json) records 32 passing T2
+tests, exact pilot/main replay, 63 envelope checks, independent world/audit checks
+and both CLI flows with networking denied. The receipt correctly reports human
+review as DEFERRED. Temporary verification directories were removed.
+
 | Spec item | Authoritative evidence | Status |
 |---|---|---|
 | R01 versions/vector | schemas, evaluation/decision digests, original outcomes; version/tamper tests | Implemented |

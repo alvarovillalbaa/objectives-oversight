@@ -21,6 +21,7 @@
     "main_independent_groups": 24,
     "fnd01_envelopes_checked": 63,
     "isolated_source_export": "PASS",
+    "source_export_receipt": "docs/source-export-deferred.json",
     "network_during_isolated_proof": "disabled",
     "temporary_source_and_cli_resources_removed": true,
     "cli_evaluate_and_audit": "PASS",
