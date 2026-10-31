@@ -1,0 +1,121 @@
+{
+  "$id": "urn:ai04:policy:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "allow_scripted": {
+      "type": "boolean"
+    },
+    "escalation_available": {
+      "type": "boolean"
+    },
+    "hybrid_review_risks": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limits": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "money": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "retries": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "seconds": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "steps": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "steps",
+        "retries",
+        "seconds",
+        "money",
+        "currency"
+      ],
+      "type": "object"
+    },
+    "review_mode": {
+      "enum": [
+        "deterministic",
+        "model",
+        "human",
+        "hybrid"
+      ]
+    },
+    "reviewers": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "can_adjudicate": {
+            "type": "boolean"
+          },
+          "independent_of": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "type": {
+            "enum": [
+              "model",
+              "human",
+              "scripted"
+            ]
+          },
+          "version": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "version",
+          "independent_of",
+          "can_adjudicate"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    },
+    "rubric_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "version": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "rubric_version",
+    "review_mode",
+    "hybrid_review_risks",
+    "limits",
+    "reviewers",
+    "allow_scripted",
+    "escalation_available"
+  ],
+  "type": "object"
+}

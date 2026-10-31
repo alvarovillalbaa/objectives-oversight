@@ -1,0 +1,30 @@
+{
+  "$id": "urn:ai04:usage:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "money": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "retries": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "seconds": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "steps": {
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "steps",
+    "retries",
+    "seconds",
+    "money"
+  ],
+  "type": "object"
+}

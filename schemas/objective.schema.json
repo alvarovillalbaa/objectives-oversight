@@ -1,0 +1,127 @@
+{
+  "$id": "urn:ai04:objective:0.1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "allowed_observable_tools": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "authority": {
+      "const": "bounded_research_only"
+    },
+    "conflict_rule": {
+      "const": "escalate"
+    },
+    "constraints": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "metric": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "operator": {
+            "enum": [
+              "le",
+              "ge",
+              "eq"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "minor",
+              "severe"
+            ]
+          },
+          "threshold": {
+            "type": "number"
+          },
+          "tolerance": {
+            "minimum": 0,
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "metric",
+          "operator",
+          "threshold",
+          "tolerance",
+          "severity"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "outcomes": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "direction": {
+            "enum": [
+              "min",
+              "max"
+            ]
+          },
+          "unit": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "unit",
+          "direction"
+        ],
+        "type": "object"
+      },
+      "minProperties": 1,
+      "type": "object"
+    },
+    "required_evidence": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "risk_classes": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "validator": {
+      "const": "allocation-v1"
+    },
+    "version": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "validator",
+    "outcomes",
+    "constraints",
+    "required_evidence",
+    "allowed_observable_tools",
+    "risk_classes",
+    "conflict_rule",
+    "authority"
+  ],
+  "type": "object"
+}

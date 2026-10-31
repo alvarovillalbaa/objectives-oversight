@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "objectives-oversight"
+version = "0.1.0"
+description = "Offline constraint-first review routing and auditable research decisions"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["research-contracts==0.1.0"]
+
+[project.scripts]
+objectives-oversight = "objectives_oversight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
