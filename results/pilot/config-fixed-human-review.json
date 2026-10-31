@@ -1,0 +1,8 @@
+{
+  "adapter": "unavailable",
+  "answerer": "answerer-fixed",
+  "arm": "fixed-human-review",
+  "external_calls": 0,
+  "objective_version": "0.1.0",
+  "rubric_version": "allocation-rubric-v1"
+}

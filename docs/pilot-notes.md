@@ -26,3 +26,20 @@ Storage Guard reported 19.9 GiB free versus 30.1 GiB including reserve. No large
 worktree, dependency installation, build, database or provider was created.
 Research artifacts use compact JSON to bound local evidence; no histories,
 environments or caches are copied into this repository.
+
+The corrected pilot's ordinary matched-coverage difference was -0.353 with a
+four-group bootstrap interval [-0.444, -0.302]. As a rough planning calculation,
+interval width / 3.92 × sqrt(4) estimates a group-difference standard deviation
+of 0.0729. A normal approximation at alpha=.05, power=.8 and a .05 difference
+gives ceil(((1.96+.84)*.0729/.05)^2)=17 independent groups. The frozen final study
+uses 24 groups, exceeding that exploratory approximation. Four pilot groups and
+fixed templates cannot justify operational rare-event or human non-inferiority
+power. Those claims remain unavailable regardless of synthetic sample count.
+
+After the corrected pilot, matched-coverage paired ratio-bootstrap intervals
+were added before final freeze. The original `analysis.json` is retained and
+`analysis-final.json` records this added pilot analysis. Pilot result envelopes
+still point to the original descriptive analysis. No final outcomes informed
+this analysis amendment. Random thinning uses task IDs and a fixed seed, without
+gold labels. The final confirmatory comparison uses the registered matched
+coverage, while unthinned comparisons remain diagnostic.

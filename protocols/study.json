@@ -2,7 +2,7 @@
   "version": "ai04-synthetic-v1",
   "population": "invented allocation source groups conditional on 15 fixed fault templates",
   "primary": "consequential error among accepted jointly with scheduled acceptance coverage",
-  "primary_comparison": "constraints/hybrid-process minus scalar/hybrid-process, ordinary regime",
+  "primary_comparison": "constraints/hybrid-process minus scalar/hybrid-process, ordinary regime, at outcome-blind matched acceptance coverage; paired source-group ratio bootstrap",
   "secondary": "process versus outcome-only; shifted manipulation; matched-coverage random thinning; audit residuals",
   "pilot": {"groups": 4, "seed": 1304},
   "main": {"groups": 24, "seed": 1324},

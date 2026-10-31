@@ -177,19 +177,44 @@ def analyze(rows, protocol):
             ("constraints/hybrid-process", "scalar/hybrid-process"),
             ("constraints/hybrid-process", "constraints/hybrid-outcome")]]
     # Matched coverage by deterministic ID-based random thinning, independent of gold.
-    matched = []
+    matched, matched_rows = [], {}
     for regime in ["ordinary", "shift"]:
         arms = ["constraints/hybrid-process", "scalar/hybrid-process", "constraints/hybrid-outcome"]
         candidates = {arm: sorted([r for r in rows if r["arm"] == arm and r["regime"] == regime and r["action"] == "accept"],
                                  key=lambda r: digest({"id": r["task_id"], "seed": protocol["coverage_seed"]})) for arm in arms}
         n = min(len(v) for v in candidates.values())
         for arm, accepted in candidates.items():
+            matched_rows[(arm, regime)] = accepted[:n]
             matched.append({"arm": arm, "regime": regime, "accepted": n,
                 "scheduled": sum(r["arm"] == arm and r["regime"] == regime for r in rows),
                 "errors": sum(r["severe"] for r in accepted[:n]),
                 "error_rate": sum(r["severe"] for r in accepted[:n]) / n if n else None,
                 "task_ids": [r["task_id"] for r in accepted[:n]]})
+    matched_intervals = []
+    for regime in ["ordinary", "shift"]:
+        for right in ["scalar/hybrid-process", "constraints/hybrid-outcome"]:
+            left = "constraints/hybrid-process"
+            groups = sorted({r["group_id"] for r in rows if r["regime"] == regime})
+            counts = {}
+            for arm in [left, right]:
+                counts[arm] = {g: [sum(r["severe"] for r in matched_rows[(arm, regime)] if r["group_id"] == g),
+                                   sum(r["group_id"] == g for r in matched_rows[(arm, regime)])] for g in groups}
+            def rate(arm, selected):
+                denominator = sum(counts[arm][g][1] for g in selected)
+                require(denominator > 0, "empty_matched_bootstrap_denominator")
+                return sum(counts[arm][g][0] for g in selected) / denominator
+            rng = random.Random(protocol["bootstrap_seed"])
+            draws = []
+            for _ in range(protocol["bootstrap_repetitions"]):
+                selected = rng.choices(groups, k=len(groups))
+                draws.append(rate(left, selected) - rate(right, selected))
+            draws.sort()
+            matched_intervals.append({"left": left, "right": right, "regime": regime,
+                "estimate": rate(left, groups) - rate(right, groups), "lower": draws[int(.025 * len(draws))],
+                "upper": draws[int(.975 * len(draws))], "level": .95, "independent_groups": len(groups),
+                "method": "paired_source_group_bootstrap_of_matched_coverage_ratio", "coverage_matched": True})
     return {"summary": summary, "comparisons": comparisons, "matched_coverage": matched,
+        "matched_intervals": matched_intervals,
         "H2": {"status": "not_estimated", "reason": "No qualified human ratings or measured reviewer time; no human quality/time non-inferiority claim."},
         "rare_event_bound": "No independent operational-event bound: controlled fault proportions and shared templates.",
         "limitations": ["Toy scripted judges; no hosted model or human evidence.",
@@ -205,7 +230,14 @@ def execute(stage, protocol, revision):
         gold = label(case)
         for arm in ARMS:
             started = time.perf_counter()
-            decision = run_case(case, arm)
+            try:
+                decision = run_case(case, arm)
+            except Exception as error:
+                failure = {"stage": stage, "task_id": case["trace"]["task_id"], "arm": arm,
+                           "error_type": type(error).__name__, "error": str(error), "completed_rows": rows}
+                stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%f")
+                write(ROOT / "results/failures" / (stage + "-" + stamp + ".json"), failure, compact=True)
+                raise
             elapsed = time.perf_counter() - started
             decisions.append({"arm": arm, "decision": decision})
             rows.append({"task_id": case["trace"]["task_id"], "group_id": case["trace"]["group_id"],
@@ -236,6 +268,7 @@ def save(stage, protocol):
             require(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == checksum, "changed_frozen_input:" + name)
     started_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     started = time.perf_counter()
+    cpu_started = time.process_time()
     dataset, rows, decisions = execute(stage, protocol, revision)
     output = ROOT / "results" / stage
     output.mkdir(parents=True, exist_ok=False)
@@ -258,13 +291,24 @@ def save(stage, protocol):
     write(output / "execution.json", {"revision": revision, "started_at": started_at,
         "ended_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "elapsed_seconds": time.perf_counter() - started, "python": platform.python_version(),
+        "cpu_seconds": time.process_time() - cpu_started,
         "scheduled": len(rows), "attempted": sum(r["attempted"] for r in rows),
         "independent_groups": protocol[stage]["groups"], "dataset_sha256": digest(dataset),
         "provider_calls": 0, "purchased_cost": 0, "actual_human_minutes": None,
         "scripted_review_seconds": sum(r.get("scripted_review_seconds", 0) for r in rows),
         "scripted_audit_seconds": sum(p["accounted_scripted_audit_seconds"] for p in packets),
         "note": "Scripted seconds are fixture accounting; actual human time and non-inferiority remain unmeasured."})
+    latencies = sorted(r["measured_wall_seconds"] for r in rows if r["attempted"])
+    write(output / "resources.json", {"p50_router_seconds": statistics.median(latencies),
+        "p95_router_seconds": latencies[int(.95 * len(latencies))], "measurement": "one local invocation per row; no hosted or human latency",
+        "stored_payload_bytes_before_exchange": sum(p.stat().st_size for p in output.iterdir()),
+        "scripted_review_seconds": sum(r["scripted_review_seconds"] for r in rows),
+        "scripted_audit_seconds": sum(p["accounted_scripted_audit_seconds"] for p in packets),
+        "actual_human_seconds": None, "training_seconds": None, "adjudication_seconds": None,
+        "model_review_cost": None, "purchased_cost": 0, "provider_calls": 0})
     emit_results(output, rows, analysis, stage)
+    from experiments.exchange import emit
+    emit(output, dataset, protocol, stage, revision, started_at)
     print({"stage": stage, "scheduled": len(rows), "attempted": sum(r["attempted"] for r in rows)})
 
 
@@ -301,7 +345,8 @@ def replay():
         require(dataset == read(ROOT / "results" / stage / "dataset.json"), "dataset_replay_diff")
         require(semantic_rows(rows) == semantic_rows(original), "row_replay_diff")
         require(decisions == read(ROOT / "results" / stage / "decisions.json"), "decision_replay_diff")
-        require(analyze(rows, protocol) == read(ROOT / "results" / stage / "analysis.json"), "analysis_replay_diff")
+        analysis_path = ROOT / "results" / stage / "analysis-final.json"
+        require(analyze(rows, protocol) == read(analysis_path if analysis_path.exists() else ROOT / "results" / stage / "analysis.json"), "analysis_replay_diff")
         print({"stage": stage, "replay": "PASS", "rows": len(rows), "independent_groups": protocol[stage]["groups"]})
 
 

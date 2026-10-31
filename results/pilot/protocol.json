@@ -1,0 +1,38 @@
+{
+  "H2": {
+    "margin": 0.02,
+    "reviewer_time_reduction": 0.2,
+    "status": "planning_only_no_human_reference"
+  },
+  "audit": "uniform within every router action including accept/reject; independent numeric world oracle; human packet unfilled",
+  "audit_per_action": 12,
+  "audit_seed": 142,
+  "bias_controls": "fixed answerer and budgets, no real answerer identity; scripted position/verbosity behavior is a designed manipulation, not measured judge bias",
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 812,
+  "coverage_seed": 991,
+  "exclusions": "none",
+  "external_calls": 0,
+  "failure_policy": "all scheduled rows retained; unavailable human and hosted model arms unattempted with reasons; abort on unexpected implementation error and preserve partial artifacts",
+  "human_accounting": "training, repeated review, random audits and adjudication must all be measured in a real study; missing here",
+  "interpretation": "no real model, human time, prevalence, safety, deployment or physical generalization",
+  "main": {
+    "groups": 24,
+    "seed": 1324
+  },
+  "minimum_coverage": 0.2,
+  "pilot": {
+    "groups": 4,
+    "seed": 1304
+  },
+  "population": "invented allocation source groups conditional on 15 fixed fault templates",
+  "practical_difference": 0.05,
+  "primary": "consequential error among accepted jointly with scheduled acceptance coverage",
+  "primary_comparison": "constraints/hybrid-process minus scalar/hybrid-process, ordinary regime, at outcome-blind matched acceptance coverage; paired source-group ratio bootstrap",
+  "scripted_audit_seconds_per_case": 15,
+  "secondary": "process versus outcome-only; shifted manipulation; matched-coverage random thinning; audit residuals",
+  "spend": 0,
+  "splits": "pilot/main group namespaces and seeds disjoint; shifted task-data forms withheld from ordinary scripted susceptibility",
+  "stopping": "complete finite matrix once; no outcome-dependent expansion",
+  "version": "ai04-synthetic-v1"
+}

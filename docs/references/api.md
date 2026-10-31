@@ -45,6 +45,10 @@ The CLI accepts strict JSON, rejects duplicate keys/nonfinite values and writes
 FND-01 payloads into a new directory. It reads no referenced files and executes
 no task instructions. `schemas OUTPUT` exports the versioned domain schemas.
 `evaluate INPUT OUTPUT` runs the fixture or an input of the same shape. Source
+`--review-file FILE` appends separate review records while preserving originals;
+duplicate review IDs fail. `audit BATCH OUTPUT --seed N --per-stratum N` exports
+blinded assignments and separate linkage with inclusion probabilities.
+Source
 use requires Python 3.11+ and research-contracts. For a compatible existing
 dependency directory, `scripts/run.py --dependency-site DIR MODULE ...` appends
 it after the interpreter's standard library; it installs or alters nothing.

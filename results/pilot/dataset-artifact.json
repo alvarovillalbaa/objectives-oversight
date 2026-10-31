@@ -1,0 +1,27 @@
+{
+  "artifact_id": "dataset",
+  "artifact_type": "dataset",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Synthetic evidence; no human-review, provider, operational or safety guarantee."
+  ],
+  "payload_path": "dataset.json",
+  "payload_schema": "urn:ai04:dataset:0.1.0",
+  "payload_sha256": "0710e95ec154f2d43b03dff808f0545c5364e24addad5de86eb1dafb1827532e",
+  "producer_version": "0.1.0",
+  "project_id": "AI-04",
+  "provenance": {
+    "created_at": "2026-10-31T18:21:13.265197Z",
+    "parent_artifact_ids": [],
+    "producer_revision": "a973b60ef317b8d7b06881f45da88d4f582c6a3d",
+    "source_refs": [
+      "urn:ai04:synthetic-study"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "allocation": "kW",
+    "counts": "tasks",
+    "time": "s"
+  }
+}
