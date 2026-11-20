@@ -1,5 +1,9 @@
 # Objectives and oversight
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** AI
+<!-- project-family:end -->
+
 Last updated: 2026-10-31
 
 AI-04 is an offline objective evaluator, bounded review router and random audit
