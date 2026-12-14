@@ -12,6 +12,10 @@ objective, policy, trace and individual review versions. Recommendations grant
 no runtime authority. Read the [supplied spec](docs/sources/AI-04-objectives-oversight.md)
 and [API contract](docs/references/api.md).
 
+An opt-in [registered audit successor](successors/registered-audit-v1/README.md)
+reconciles complete sampling frames/packets and emits exact stratum fractions.
+The original source, frozen studies and deferred human-review status are preserved.
+
 Use Python 3.11+, research-contracts 0.1.0 and its validator dependencies.
 With research-contracts alongside this checkout and dependencies available:
 

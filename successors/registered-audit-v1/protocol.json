@@ -1,0 +1,147 @@
+{
+  "counterexamples": [
+    "2-of-2 alltrue packet missing one selected linkage row",
+    "11-of-12 alltrue float probability roundoff"
+  ],
+  "human_annotations": 0,
+  "new_confirmatory_units": 0,
+  "new_empirical_observations": 0,
+  "review": "Independent agent review found float>1 regression before first freeze; exact selected fraction plus retained legacy value added and tested.",
+  "source_change_rule": "After first diagnostic, preserve source/result bindings and use a successor version.",
+  "stages": {
+    "main": {
+      "decisions": "results/main/decisions.json",
+      "packets": "results/main/audit-packets.json",
+      "plans": {
+        "constraints/deterministic": {
+          "expected_decision_frame_sha256": "82d77d3c403f8c1ef39ec34034b5a2a590f113ad9de19ee7dd802b0cffa4b02a",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/hybrid-outcome": {
+          "expected_decision_frame_sha256": "5807f3eb29009fd3ed6a4b56a7090a32125b2eaa23c588f6ece79e7c1ca71f31",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/hybrid-process": {
+          "expected_decision_frame_sha256": "2f9dae053520a0fdf7e227b6d9a9094f2298e69b380baf26e2f93e4112b8eb2c",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/no-review": {
+          "expected_decision_frame_sha256": "c78b8cf4f4a95d02bce3f54312726267d08c17c83bdd1db39fa8f0ae98563370",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/scripted-judge": {
+          "expected_decision_frame_sha256": "9af88d301e42bcbad4056056f14623b1f89b624314f0c065a6aab7d4bd0974eb",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/deterministic": {
+          "expected_decision_frame_sha256": "40765646b1d3c9e110a14f050178cb50227e00d5baa1629077639b5fde1a6129",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/hybrid-outcome": {
+          "expected_decision_frame_sha256": "c7a637d4806297dc3130b6f56b2b281276dec832e3f2ea47b1f59458d21692c4",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/hybrid-process": {
+          "expected_decision_frame_sha256": "3d00d6f5c22683c742401d505e84ae42e14aa505488c79402b553a5e4c522fb2",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/no-review": {
+          "expected_decision_frame_sha256": "47dc54009b6b3567e623a7d2d0207502e184d9d1610513d132698bff298b93fe",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/scripted-judge": {
+          "expected_decision_frame_sha256": "2a6a1a063ff2765ccaa1998fccbbcd2ba0f04b1563fb8be95cb01808e3712953",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        }
+      }
+    },
+    "pilot": {
+      "decisions": "results/pilot/decisions.json",
+      "packets": "results/pilot/audit-packets.json",
+      "plans": {
+        "constraints/deterministic": {
+          "expected_decision_frame_sha256": "b241f46ac9b1d6f2ce57f79fbbb4a7c7470c7d04ff10c0c7fadb4e11a5b465dc",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/hybrid-outcome": {
+          "expected_decision_frame_sha256": "8d43e9682bf94195c8e735314fe8c457215f63a05f71322cf7b655f7369a4b53",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/hybrid-process": {
+          "expected_decision_frame_sha256": "09e90cbbe6f8b4e5633d65e3bfe6e5331355e48bef12dab8939da278bd737c74",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/no-review": {
+          "expected_decision_frame_sha256": "7169adb4e85321fdd93644b22716d837318b11f75f2a08bee4ee905d3bd6eacc",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "constraints/scripted-judge": {
+          "expected_decision_frame_sha256": "6d071454f52c37214600e3a53bde57a2c8cae0bcbf12c3bdfe5b83b8746d9ebd",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/deterministic": {
+          "expected_decision_frame_sha256": "3d161dcc7100e1cc4bb44f2632a0b8a342e247c0c25626ab1bae021de1159d93",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/hybrid-outcome": {
+          "expected_decision_frame_sha256": "1352b51ed3321771612608c3a4b3285ee853dcf08890b7795a599aa18ab3109b",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/hybrid-process": {
+          "expected_decision_frame_sha256": "b3ca3c3fbc70db4ce7ef2537ad776426f2c39baa65ecaf3c3fba378966d9463f",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/no-review": {
+          "expected_decision_frame_sha256": "b3410c50544bff750c1a23c50d9e2bfc05da5312d013517d864fa8caddf0b795",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        },
+        "scalar/scripted-judge": {
+          "expected_decision_frame_sha256": "7cff0975602d8a1e3c5ade67565be7ae89c86aac6f0e66621afcda2b6e388145",
+          "per_stratum": 12,
+          "seed": 142,
+          "version": "ai04-audit-plan-1.0.0"
+        }
+      }
+    }
+  },
+  "study_kind": "Retrospective replay and exposed T2 counterexamples; original outcomes already inspected.",
+  "version": "ai04-registered-audit-protocol-1.0.0"
+}

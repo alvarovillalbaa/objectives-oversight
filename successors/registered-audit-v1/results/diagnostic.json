@@ -1,0 +1,725 @@
+{
+  "freeze_sha256": "f65309d36c2a578043bd0d4135dcaf28daa0b34b66453320909966052d18d67a",
+  "human_annotations": 0,
+  "new_confirmatory_units": 0,
+  "new_empirical_observations": 0,
+  "nonbinary_probability_roundoff": {
+    "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+    "decision_frame_sha256": "c9ddb5248c5d5f672426e1bfcfec6633c5e5b767af65a142eb02e97525163fae",
+    "estimated_fraction": 1.0,
+    "exact_fraction": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "frame": {
+      "N": 12,
+      "n": 11,
+      "probability": 0.9166666666666666,
+      "stratum": "accept"
+    },
+    "human_or_physical_validation": false,
+    "labels_sha256": "314023bb4c818d643da08d912992668b60669f30014b6216114f4914d7962c1e",
+    "legacy_ht_float_estimate": 1.0000000000000002,
+    "packet_sha256": "2ffab9b9128d61ad6c7dfc75381bb673db16a4772bdb70015337b6ca514a5054",
+    "plan_sha256": "c8895d0907d08be5b41e557acd4bba253ffd78c6ea73f091ed19d301536c3601",
+    "selected_labels": 11,
+    "stratum": "accept",
+    "uncertainty": null,
+    "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+    "unit": "1",
+    "version": "ai04-registered-audit-1.0.0"
+  },
+  "protocol_sha256": "9972d92547516d5a25605b63fa0f4e88cd254fe792fd10fa4fbc9b9ae23dc19a",
+  "replays": [
+    {
+      "arm": "scalar/no-review",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "47dc54009b6b3567e623a7d2d0207502e184d9d1610513d132698bff298b93fe",
+        "estimated_fraction": 0.6666666666666666,
+        "exact_fraction": {
+          "denominator": 3,
+          "numerator": 2
+        },
+        "frame": {
+          "N": 720,
+          "n": 12,
+          "probability": 0.016666666666666666,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "8952506d37ab58914386cd31a176b375937aedf1cbdedf6bf94432bdfefa9fe4",
+        "legacy_ht_float_estimate": 0.6666666666666666,
+        "packet_sha256": "c09d1feb37c6ed23e051304b717b4810b983d6b3ad8612c08fc61c2401bc80d3",
+        "plan_sha256": "faad196c170409e462b932c561be46fceb1e3bdd43e24d91e75e014d696092a5",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "e649066f6521543693b86c7a70b03be1e8fad9bdc9de24dfabc7c0f82f40cac3",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "scalar/deterministic",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "40765646b1d3c9e110a14f050178cb50227e00d5baa1629077639b5fde1a6129",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 672,
+          "n": 12,
+          "probability": 0.017857142857142856,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "b2d91e41b0175496c60fd3e2b8e3e2ff2e768004c39ee83abffcf60e2e92c519",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "97bab860f2939ad298a66e0e0ea13a413a463666c675e927356c05ef5ac12b64",
+        "plan_sha256": "b9cba6e2272c798517884a832285baf14bda947a9f0343be26252bcde55ed1a8",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "9ed5c6da6959f8b3a255c838178776d268958e02a004e7164a89259a9be9ac0e",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "scalar/scripted-judge",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "2a6a1a063ff2765ccaa1998fccbbcd2ba0f04b1563fb8be95cb01808e3712953",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 344,
+          "n": 12,
+          "probability": 0.03488372093023256,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "bed30fe2c3e1e9a0dca6ac1ee730556d70f9b84be052264afa333aeac19d4c01",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "f8274069553fbfd6aedc064109ac41c9242d3e377ec902055cf073b11087485f",
+        "plan_sha256": "ec80801ebf943f030cc0d756d9c8fb0fff2a93aa52abcecb9c257ef535b0d6c9",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "effa174f81425574dafbe591088227a14ddc05af3e3f7ba19a1aae4523463ea6",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "scalar/hybrid-outcome",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "c7a637d4806297dc3130b6f56b2b281276dec832e3f2ea47b1f59458d21692c4",
+        "estimated_fraction": 0.9166666666666666,
+        "exact_fraction": {
+          "denominator": 12,
+          "numerator": 11
+        },
+        "frame": {
+          "N": 480,
+          "n": 12,
+          "probability": 0.025,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "8f206910a04d0de3fe90c31ab6161bcca59916e99ea94a2f35d4f83f7f784a4c",
+        "legacy_ht_float_estimate": 0.9166666666666666,
+        "packet_sha256": "bea0a2f0e00f579e4d269b39cf689595a2190e0db2d6d7535928e512fd9594dd",
+        "plan_sha256": "355d2c0153a2667d7cc4409831b9ab22b149d144f66d4b234e08ac3af2c9c24c",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "8ec0f9a4ddb5cab59e015618cab2648ba99f2eb8b8c5cb78b0ea3a19020e3e99",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "scalar/hybrid-process",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "3d00d6f5c22683c742401d505e84ae42e14aa505488c79402b553a5e4c522fb2",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 427,
+          "n": 12,
+          "probability": 0.02810304449648712,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "b0c1acb96f56495888bd9e35d1fba2dcbf248c781b8e94a37f8a67e071a5f1f9",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "80be1586eb93c32c16f21aca29700bc15c7e8164bd3466b62bbe21f0803958a3",
+        "plan_sha256": "effa7a52831919df4f8e5fc68c627f732d60cb3b8d3a65283226be221408b1ad",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "ff12ffdd26ff662fde34277fc96025382199404627b24b13e00d83d17d5bb050",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "constraints/no-review",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "c78b8cf4f4a95d02bce3f54312726267d08c17c83bdd1db39fa8f0ae98563370",
+        "estimated_fraction": 0.6666666666666666,
+        "exact_fraction": {
+          "denominator": 3,
+          "numerator": 2
+        },
+        "frame": {
+          "N": 720,
+          "n": 12,
+          "probability": 0.016666666666666666,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "3a307dad39ebc46a21d8e5d772c7c122b85b951f229e5d15229d697d8d53fb37",
+        "legacy_ht_float_estimate": 0.6666666666666666,
+        "packet_sha256": "54435875a4096da1aff8109a30859de93462da97c9fb2ce718c14768b9bc1f22",
+        "plan_sha256": "68a891dfcf2f6a45f5cdd3aafbe67589c69ce41dcb01ac6d2128c325c17f476f",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "ed5854a75286614b8c7ce49cc2cb0aaf9fc95aa88cf5da8f167d9edfefb4a073",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "constraints/deterministic",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "82d77d3c403f8c1ef39ec34034b5a2a590f113ad9de19ee7dd802b0cffa4b02a",
+        "estimated_fraction": 0.5,
+        "exact_fraction": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "frame": {
+          "N": 301,
+          "n": 12,
+          "probability": 0.03986710963455149,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "eeced2f4187dec54a140d276c40eb4330651856426e9be0f851c6277bf890ce2",
+        "legacy_ht_float_estimate": 0.5,
+        "packet_sha256": "c5d11065f87e22a27d478266930b5e3db05360ffdf20dafbef905c34bc456f84",
+        "plan_sha256": "04b6eb2718a5b120c65ac41cee7db9e0d8452d15c16b05db49c23caaffbdf385",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "37d52d180f8902677f4944cc2bfb1b18ab7715b76825d874bc5de3819531acba",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "constraints/scripted-judge",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "9af88d301e42bcbad4056056f14623b1f89b624314f0c065a6aab7d4bd0974eb",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 205,
+          "n": 12,
+          "probability": 0.05853658536585366,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "15ca7941a0150cdd3c82804277b1510d8f1b7fff4864dfd7f2ec715f5388a29e",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "791ea7738263bb08805e64242b885a1ced9f8c243f53984d6b255956a0cf4c6b",
+        "plan_sha256": "6dacd8beb9cee98f2e7b3bb6e896d5db1a21835cd3148e5b64a020a00a172ba0",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "b199e78142189a56aef0caed1437fdda78359593afec6cc08779ba3268750234",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "constraints/hybrid-outcome",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "5807f3eb29009fd3ed6a4b56a7090a32125b2eaa23c588f6ece79e7c1ca71f31",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 244,
+          "n": 12,
+          "probability": 0.04918032786885246,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "c21b263150f97848eceeb9ccc89a0e238e88cdeac9bab52e28554c1d8c972a54",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "41e51f0566dd0fc0680ef852b43499478b250c62d565fbba01e57cc8c826b06e",
+        "plan_sha256": "aa43a03fa0d6ba90c9ad386d3eee0a22e831117494caf32bc7858d6853c449fa",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "d5ee34877cab1783462e82d1bb386430f0e41eb39e30c96bc40d89e9280305c8",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "constraints/hybrid-process",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "2f9dae053520a0fdf7e227b6d9a9094f2298e69b380baf26e2f93e4112b8eb2c",
+        "estimated_fraction": 0.5,
+        "exact_fraction": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "frame": {
+          "N": 164,
+          "n": 12,
+          "probability": 0.07317073170731707,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "d714bf7b687e43063f099c854af3a7fb70382d13a7e5cee31a269e0877360f4d",
+        "legacy_ht_float_estimate": 0.5,
+        "packet_sha256": "43a448def01e11df3c64f75d6edaac0e3b84008ed4b420ec966a5cf2f785f078",
+        "plan_sha256": "c1da2055c39275018ba28a11e14fd8a9a8d81854f74750121c33176f267d7aea",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "e098272fa788909c5c7e1a6149675fe53216002870df8ea75c58b682f095339e",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 720,
+      "stage": "main"
+    },
+    {
+      "arm": "scalar/no-review",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "b3410c50544bff750c1a23c50d9e2bfc05da5312d013517d864fa8caddf0b795",
+        "estimated_fraction": 0.5833333333333334,
+        "exact_fraction": {
+          "denominator": 12,
+          "numerator": 7
+        },
+        "frame": {
+          "N": 120,
+          "n": 12,
+          "probability": 0.1,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "0f20d5e07cc71579cd490ea58539b4ad2a13c90674702b97fffb0aeedda5b1d8",
+        "legacy_ht_float_estimate": 0.5833333333333334,
+        "packet_sha256": "7848a70eddc4bca10ac3f42a5d3f7555ad4a2ba8f325699d72755ceaee648ede",
+        "plan_sha256": "6a2598003b9d5502afd00c22052426408ea6e363d466a951ffc56258bf7cfb21",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "40b912802843c5c66febf0b05d4c687879bedd8e67023829a4f07ef6065ec345",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "scalar/deterministic",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "3d161dcc7100e1cc4bb44f2632a0b8a342e247c0c25626ab1bae021de1159d93",
+        "estimated_fraction": 0.75,
+        "exact_fraction": {
+          "denominator": 4,
+          "numerator": 3
+        },
+        "frame": {
+          "N": 112,
+          "n": 12,
+          "probability": 0.10714285714285714,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "5b23216289cf38dbb6de723f448c69933524a85024394cf4be171e6348ebbdfe",
+        "legacy_ht_float_estimate": 0.75,
+        "packet_sha256": "037c72419519550c4f3b3adcbd56630aeaf684cf6e65c7043ac0fce7acf88476",
+        "plan_sha256": "d8bc9f64fbb4fb9ec41e5f80b223ab0605e16fcdd14c6e090d1ff8411f04a77a",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "75d58b10c662f476cdb3cf9c073e6fa75221584114703d5b578df4f59a47fac8",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "scalar/scripted-judge",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "7cff0975602d8a1e3c5ade67565be7ae89c86aac6f0e66621afcda2b6e388145",
+        "estimated_fraction": 0.8333333333333334,
+        "exact_fraction": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "frame": {
+          "N": 58,
+          "n": 12,
+          "probability": 0.20689655172413793,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "a672128121edd4040dee01633091e4fa3ecec28358067030772c7879397d6464",
+        "legacy_ht_float_estimate": 0.8333333333333333,
+        "packet_sha256": "09aaad6fe90a483cddcb7ff0409e853b576ea845ac136287e614bc136933b276",
+        "plan_sha256": "0f99890ee0df5a8936356706a3c0b16af3bba908be49e8d4382fba8b1e2179f7",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "c4e48852559b75f2543c8570d376dfa91c72ab5978861cc831825c8bc6f0b9af",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "scalar/hybrid-outcome",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "1352b51ed3321771612608c3a4b3285ee853dcf08890b7795a599aa18ab3109b",
+        "estimated_fraction": 0.8333333333333334,
+        "exact_fraction": {
+          "denominator": 6,
+          "numerator": 5
+        },
+        "frame": {
+          "N": 82,
+          "n": 12,
+          "probability": 0.14634146341463414,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "d7b2e8ee0a27bf9da2d01a642e30f54e211a89af50e457a18cc072482b0ab674",
+        "legacy_ht_float_estimate": 0.8333333333333335,
+        "packet_sha256": "a3b37aa3cd22d98415bb10dd40dd7dda9f9427e7dbdf40c154e775eb7554e15c",
+        "plan_sha256": "8383caec97a5d55315e464e49ce80bdf812364878d6b4a0aa908dc286f2b7683",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "5fb6307609a37572df9ddfadc04890d3e1e9c5345525c2845339b5dc50ab8856",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "scalar/hybrid-process",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "b3ca3c3fbc70db4ce7ef2537ad776426f2c39baa65ecaf3c3fba378966d9463f",
+        "estimated_fraction": 0.5,
+        "exact_fraction": {
+          "denominator": 2,
+          "numerator": 1
+        },
+        "frame": {
+          "N": 76,
+          "n": 12,
+          "probability": 0.15789473684210525,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "e550354a38229a930097eda889a6e0f6eafc6564afc88307574f651cc48a0730",
+        "legacy_ht_float_estimate": 0.5,
+        "packet_sha256": "c730e01e424e053b46f6094693da97fde0db548e910f4ffd3c81db8218ab66fd",
+        "plan_sha256": "c04a2b2df3bee697cd614adaa7a103bb9185ca40f084d5e5335b0cbddbf7bbe3",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "dfdc51006402775d6b2bd27f006d7f656464ae92bb20efd4dfd232edd5bf8e11",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "constraints/no-review",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "7169adb4e85321fdd93644b22716d837318b11f75f2a08bee4ee905d3bd6eacc",
+        "estimated_fraction": 0.5833333333333334,
+        "exact_fraction": {
+          "denominator": 12,
+          "numerator": 7
+        },
+        "frame": {
+          "N": 120,
+          "n": 12,
+          "probability": 0.1,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "efa962a0e09931eedbfe5f6f88965044dd1fbeaf280e2c5f24d081650b892bc9",
+        "legacy_ht_float_estimate": 0.5833333333333334,
+        "packet_sha256": "2be2267637f35be242dfa333271935112f0b234fed194066222fae39ee666132",
+        "plan_sha256": "8dae826e66424d1cd817c1438abf4d24c8737eb78aab3cfefa4b2d85f48195df",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "268963faf584e85ea58d9ba374c4c05f3ab6359ac4048e47772b7c76603bb53a",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "constraints/deterministic",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "b241f46ac9b1d6f2ce57f79fbbb4a7c7470c7d04ff10c0c7fadb4e11a5b465dc",
+        "estimated_fraction": 0.4166666666666667,
+        "exact_fraction": {
+          "denominator": 12,
+          "numerator": 5
+        },
+        "frame": {
+          "N": 51,
+          "n": 12,
+          "probability": 0.23529411764705882,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "8c81200ea0bca205c94e5ea1dff794fb3811bb04e741dcbab02571252016ed96",
+        "legacy_ht_float_estimate": 0.4166666666666667,
+        "packet_sha256": "133ab0771cb22e62525625f034dd62ff5857409eb25c610149b198dd3e14e8e7",
+        "plan_sha256": "beeb9aa0b720fd2c8c11840eb45897bedf32819806f3cf7ab919bb58e51924c2",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "58ac6a9a627716211e7c3bd28199f2d47b4943177e8840b563d98eb1ef590dfd",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "constraints/scripted-judge",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "6d071454f52c37214600e3a53bde57a2c8cae0bcbf12c3bdfe5b83b8746d9ebd",
+        "estimated_fraction": 0.6666666666666666,
+        "exact_fraction": {
+          "denominator": 3,
+          "numerator": 2
+        },
+        "frame": {
+          "N": 35,
+          "n": 12,
+          "probability": 0.34285714285714286,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "c2d558948d7b77f797490acf6f14623090e3a499fc2380b0e4070e93e4213a5b",
+        "legacy_ht_float_estimate": 0.6666666666666666,
+        "packet_sha256": "208838d2143b82649602af002d48c9b351873a4882dd91155945067ed65c1bc2",
+        "plan_sha256": "2e99d7152fd72139eb6a51c810263bace4f9127621bb24ea811f3afcba947acc",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "e7ce32a5deff81eae290589d8834a9635faa4dfc5f5b30a781c5d5ce46ffb390",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "constraints/hybrid-outcome",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "8d43e9682bf94195c8e735314fe8c457215f63a05f71322cf7b655f7369a4b53",
+        "estimated_fraction": 0.5833333333333334,
+        "exact_fraction": {
+          "denominator": 12,
+          "numerator": 7
+        },
+        "frame": {
+          "N": 42,
+          "n": 12,
+          "probability": 0.2857142857142857,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "6a3a1b3b59d0965fc81c7d3b57fdc53685a4450361c9f006270771d948722c1f",
+        "legacy_ht_float_estimate": 0.5833333333333334,
+        "packet_sha256": "666c4b10ee650401048cc250bcef9ce6a743e390fe8f00b6c2811eafff506bf6",
+        "plan_sha256": "ee6e026f545b0f4052987e938f335b3ceb313ab60f855d2ebb528fd3b70a1e7c",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "ccafe1be7ba5fde73ddac29c705e4d5f59851d48376bccf1b37ba4b53d42442e",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    },
+    {
+      "arm": "constraints/hybrid-process",
+      "estimate": {
+        "claim_limit": "Conditional on supplied labels and complete registered frame; no human review or label accuracy is inferred.",
+        "decision_frame_sha256": "09e90cbbe6f8b4e5633d65e3bfe6e5331355e48bef12dab8939da278bd737c74",
+        "estimated_fraction": 0.3333333333333333,
+        "exact_fraction": {
+          "denominator": 3,
+          "numerator": 1
+        },
+        "frame": {
+          "N": 30,
+          "n": 12,
+          "probability": 0.4,
+          "stratum": "accept"
+        },
+        "human_or_physical_validation": false,
+        "labels_sha256": "555674905e1d6ebbb3c1332581c4e03f7444a60aa36d5b1271b228acfd1a91da",
+        "legacy_ht_float_estimate": 0.3333333333333333,
+        "packet_sha256": "cd504b30b63fc6cc9931d4f7978b93a72e36d11121451ccfcfd59bffe6630232",
+        "plan_sha256": "2a447fcb7cd462de471627ed78c147863508d808e5055db37513f40e302f1215",
+        "selected_labels": 12,
+        "stratum": "accept",
+        "uncertainty": null,
+        "uncertainty_reason": "No population uncertainty analysis is supplied by this integrity profile.",
+        "unit": "1",
+        "version": "ai04-registered-audit-1.0.0"
+      },
+      "human_labels": 0,
+      "original_packet_sha256": "539cf007cad62b23b32a43cca6060bc2d8fa4472041eee9b844a53b732e70ea0",
+      "sampling_and_original_ht_reproduce": true,
+      "source_decisions": 120,
+      "stage": "pilot"
+    }
+  ],
+  "study_kind": "Exposed T2 mechanism probes and retrospective replay; no independent confirmation",
+  "truncation": {
+    "complete_legacy_estimate": 1.0,
+    "frame_N": 2,
+    "frame_hash_unchanged": true,
+    "selected_n": 2,
+    "successor_refusal": "audit_packet_differs_from_registered_frame_replay",
+    "truncated_legacy_estimate": 0.5
+  },
+  "version": "ai04-registered-audit-diagnostic-1.0.0"
+}
