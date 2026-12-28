@@ -1,0 +1,81 @@
+{
+  "binding_checks": {
+    "all_exact": true,
+    "new_source_and_inputs": 21,
+    "original_frozen_paths": 24
+  },
+  "file_sha256": {
+    "README.md": "270b5fec15fc84aa975af22136c63f1f6d487574ebd35719f55d47398431053e",
+    "docs/references/registered-audit-v1.md": "f951321caade36068ce7cc2a2675815b46e70c0097e0d3118ad924a50850fd84",
+    "successors/registered-audit-v1/README.md": "15332c67e8c281119391498eca2d82b8e8e94c82242b5a2933233dff7c4cd28c",
+    "successors/registered-audit-v1/baseline.json": "eb379eaeaabfe2479943c1aecfbf98762f90c0efaa3c7d60ed4bc9e877ebf5c9",
+    "successors/registered-audit-v1/freeze.json": "abb03e44e6fad00ae4fa470da52d7e0c86247671806c41cc0901d4cbf6897ba1",
+    "successors/registered-audit-v1/protocol.json": "b801248277041987ee65d9ca50ae79265c60c3a004d8afca454ab58d8928d4de",
+    "successors/registered-audit-v1/registered_audit.py": "4ca0893a0944cc40e139e73365c9389b3c73414045ada0b2ee5c27bc78d973c6",
+    "successors/registered-audit-v1/results/diagnostic.json": "89791e90c4f9a03e93e6c2e97c30488cf32c9e611298997e9305d313470a8042",
+    "successors/registered-audit-v1/study.py": "ea333278c1116f45f1e50059fae625e85eb8f6a86f072098db34acdfa778d0bd",
+    "successors/registered-audit-v1/test_registered_audit.py": "40655a700be829e1e37d844edce518ec11a57784b15aeda999a12204ae31fff5"
+  },
+  "independent_review": "Agent source review plus N12,n11 roundoff regression; corrected with exact Fraction(count,n), legacy float retained; follow-up independently confirmed corrected case. Same-team software review, no human research annotation.",
+  "live_jobs": [],
+  "local_markdown_links": 10,
+  "new_diagnostic": {
+    "all_true_11_of_12_exact_fraction": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "first_capture_and_exact_replay": "PASS",
+    "historical_packets_replayed": 20,
+    "legacy_float_retained": 1.0000000000000002,
+    "new_confirmatory_units": 0,
+    "new_empirical_observations": 0,
+    "new_human_annotations": 0,
+    "original_sampling_blinding_and_ht_float_unchanged": true,
+    "truncated_packet_refused": true
+  },
+  "new_focused_tests": 9,
+  "not_verified": [
+    "No source-export, new installation or hosted CI proof in this task",
+    "No human labels or reviewer-independence authentication",
+    "No physical validation, omitted-frame discovery or population uncertainty analysis"
+  ],
+  "original_study_replay": {
+    "human_review": "DEFERRED",
+    "main_groups": 24,
+    "main_rows": 8640,
+    "pilot_groups": 4,
+    "pilot_rows": 1440,
+    "status": "PASS"
+  },
+  "original_tests": 32,
+  "original_verifier": {
+    "audit_selection": "PASS",
+    "cli": "PASS",
+    "fnd01_envelopes": 63,
+    "original_frozen_paths": 24,
+    "status": "PASS",
+    "world_labels": "independent Fraction consistency checks PASS"
+  },
+  "preserved_development_failures": [
+    {
+      "issue": "Initial float0<=estimate<=1 guard refused valid all-true N12,n11 due legacy1.0000000000000002",
+      "resolution": "Fixed before first freeze with exact rational selected fraction, no clipping; new regression."
+    },
+    {
+      "command": "PYTHONPATH=src:../research-contracts/src python scripts/verify.py",
+      "issue": "ModuleNotFoundError: experiments after earlier checks",
+      "resolution": "Reran with repository root on PYTHONPATH=src:.:../research-contracts/src; complete original verifier PASS, no source change."
+    }
+  ],
+  "public_cli": {
+    "existing_output_refused": true,
+    "matches_api": true,
+    "socket_and_dns_denied": true,
+    "temporary_cli_files_removed": true
+  },
+  "publication": "Local uncommitted addition only; no branch, commit, push or PR",
+  "recorded_on": "2026-11-16",
+  "status": "PASS",
+  "version": "ai04-registered-audit-verification-1.0.0",
+  "whitespace": "git diff --check and added-file no-index checks PASS"
+}

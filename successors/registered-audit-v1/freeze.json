@@ -1,0 +1,28 @@
+{
+  "files": {
+    "protocols/freeze.json": "8c3486f72ce1a21511f628307a10c6a504122609deaa0e080e0ad7c327a7e698",
+    "protocols/study.json": "3e17acad4382a60403c16ac8284c073356ea83d493852daa8795430204c850f8",
+    "results/main/audit-packets.json": "ca32e153f6168008469f16a45d25230a6d21a753a50b330a1007b63727d10f2b",
+    "results/main/decisions.json": "540c724d4e051f4cde0b5707913b728ee89d70c500b442417858459b9b5bc67e",
+    "results/pilot/audit-packets.json": "603ff819867d52d78b76ae8eb0eacbe277ac42dbb4f94f952f244dd4e9abe545",
+    "results/pilot/decisions.json": "bc637b909a47c0893e66408520db1b790b169fbb2043accabf2f06a0957a1d35",
+    "src/objectives_oversight/__init__.py": "cdfa526241072ee9feb056e519ab858ec75400521510f13e7e3a168dd6ebe190",
+    "src/objectives_oversight/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "src/objectives_oversight/audit.py": "865b9deed5c1e5f482303e3455ba1adb041b53f6a09f9d0d6860715996ee5c25",
+    "src/objectives_oversight/cli.py": "7983997a1fb274bb5c0af2f6e1a6512266ae8bdd0ecb285052aa77535b4b744f",
+    "src/objectives_oversight/contracts.py": "9914904ac43cb2fc9af523aeab20b59b320cc3fb514e1ff85f0325ea9dd13119",
+    "src/objectives_oversight/domain.py": "dda0770a96690d4f66a59be6bb27a0a5d6badb06b860559afb24bae10501280f",
+    "src/objectives_oversight/envelopes.py": "0d399757d5b21a9e038a18e8b5b73fb0e8012b14ee8ffd816e1f1f15be5471dc",
+    "src/objectives_oversight/evaluation.py": "c435d156e4c21f47342c9b396e1ea3ce9ebcf3150876cd442daba51b3dae6bc5",
+    "src/objectives_oversight/io.py": "d97cc58af51e2bd88cccec67cbf49461adc9a00fc93fff4929900fc09f5e7d12",
+    "src/objectives_oversight/routing.py": "108a2ca8b085e7d5e794f57ccc1901a74be770cfe5d5dbf9da84c71583e425c6",
+    "successors/registered-audit-v1/baseline.json": "eb379eaeaabfe2479943c1aecfbf98762f90c0efaa3c7d60ed4bc9e877ebf5c9",
+    "successors/registered-audit-v1/protocol.json": "b801248277041987ee65d9ca50ae79265c60c3a004d8afca454ab58d8928d4de",
+    "successors/registered-audit-v1/registered_audit.py": "4ca0893a0944cc40e139e73365c9389b3c73414045ada0b2ee5c27bc78d973c6",
+    "successors/registered-audit-v1/study.py": "ea333278c1116f45f1e50059fae625e85eb8f6a86f072098db34acdfa778d0bd",
+    "successors/registered-audit-v1/test_registered_audit.py": "40655a700be829e1e37d844edce518ec11a57784b15aeda999a12204ae31fff5"
+  },
+  "recorded_on": "2026-11-16",
+  "registration": "Local hash freeze before first diagnostic; historical outcomes and authored tests already inspected, no committed or prospective empirical registration.",
+  "version": "ai04-registered-audit-freeze-1.0.0"
+}

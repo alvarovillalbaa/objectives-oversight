@@ -1,0 +1,15 @@
+{
+  "files": {
+    "__init__.py": "cdfa526241072ee9feb056e519ab858ec75400521510f13e7e3a168dd6ebe190",
+    "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "audit.py": "865b9deed5c1e5f482303e3455ba1adb041b53f6a09f9d0d6860715996ee5c25",
+    "cli.py": "7983997a1fb274bb5c0af2f6e1a6512266ae8bdd0ecb285052aa77535b4b744f",
+    "contracts.py": "9914904ac43cb2fc9af523aeab20b59b320cc3fb514e1ff85f0325ea9dd13119",
+    "domain.py": "dda0770a96690d4f66a59be6bb27a0a5d6badb06b860559afb24bae10501280f",
+    "envelopes.py": "0d399757d5b21a9e038a18e8b5b73fb0e8012b14ee8ffd816e1f1f15be5471dc",
+    "evaluation.py": "c435d156e4c21f47342c9b396e1ea3ce9ebcf3150876cd442daba51b3dae6bc5",
+    "io.py": "d97cc58af51e2bd88cccec67cbf49461adc9a00fc93fff4929900fc09f5e7d12",
+    "routing.py": "108a2ca8b085e7d5e794f57ccc1901a74be770cfe5d5dbf9da84c71583e425c6"
+  },
+  "purpose": "Immutable existing 0.1 audit and decision contracts; isolated successor binding."
+}
