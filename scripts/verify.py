@@ -24,8 +24,10 @@ def verify():
     assert digest(read(ROOT / "protocols/study.json")) == frozen["protocol_sha256"]
     for name, checksum in frozen["files"].items():
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == checksum, name
-    for source in read(ROOT / "docs/sources/provenance.json")["files"]:
-        assert hashlib.sha256((ROOT / source["path"]).read_bytes()).hexdigest() == source["sha256"]
+    for source in read(ROOT / "docs/provenance/provenance.json")["files"]:
+        # The supplied manifest retains its original archive paths.
+        path = source["path"].replace("docs/sources/", "docs/provenance/", 1)
+        assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == source["sha256"]
     assert digest(read(ROOT / "results/main/dataset.json")) == frozen["main_dataset_sha256"]
     envelopes = 0
     for directory in sorted((ROOT / "results").iterdir()):
