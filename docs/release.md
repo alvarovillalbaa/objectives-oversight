@@ -51,7 +51,7 @@ new installs. Existing compatible validator packages were read without mutation.
 
 Only AI-04 is changed. Sibling contract/evaluation/data/runtime repositories
 remain read-only dependencies or planning context. Copied specs retain their
-archive-entry checksums in `docs/sources/provenance.json`. No paid resource,
+archive-entry checksums in `docs/provenance/provenance.json`. No paid resource,
 service, database, tool execution, auth change or physical experiment was added.
 
 The deferred scientific work requires qualified reviewers and an actual review
